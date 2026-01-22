@@ -1,0 +1,102 @@
+import 'package:fluffychat/di/global/get_it_initializer.dart';
+import 'package:fluffychat/utils/dialog/twake_dialog.dart';
+import 'package:fluffychat/utils/responsive/responsive_utils.dart';
+import 'package:fluffychat/widgets/app_bars/twake_app_bar.dart';
+import 'package:fluffychat/widgets/app_bars/twake_app_bar_style.dart';
+import 'package:fluffychat/widgets/matrix.dart';
+import 'package:flutter/material.dart';
+import 'package:fluffychat/generated/l10n/app_localizations.dart';
+import 'package:go_router/go_router.dart';
+import 'package:linagora_design_flutter/linagora_design_flutter.dart';
+import 'package:fluffychat/widgets/layouts/max_width_body.dart';
+import 'settings_notifications.dart';
+
+class SettingsNotificationsView extends StatelessWidget {
+  final SettingsNotificationsController controller;
+  final responsive = getIt.get<ResponsiveUtils>();
+
+  SettingsNotificationsView(this.controller, {super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: LinagoraSysColors.material().onPrimary,
+      appBar: TwakeAppBar(
+        title: L10n.of(context)!.notifications,
+        context: context,
+        centerTitle: true,
+        withDivider: true,
+        leading: responsive.isMobile(context)
+            ? Padding(
+                padding: TwakeAppBarStyle.leadingIconPadding,
+                child: IconButton(
+                  tooltip: L10n.of(context)!.back,
+                  icon: const Icon(Icons.arrow_back_ios),
+                  onPressed: () => context.pop(),
+                  iconSize: TwakeAppBarStyle.leadingIconSize,
+                ),
+              )
+            : const SizedBox.shrink(),
+      ),
+      body: MaxWidthBody(
+        withScrolling: true,
+        child: StreamBuilder(
+          stream: Matrix.of(context)
+              .client
+              .onAccountData
+              .stream
+              .where((event) => event.type == 'm.push_rules'),
+          builder: (BuildContext context, _) {
+            return Column(
+              children: [
+                SwitchListTile.adaptive(
+                  value: !Matrix.of(context).client.allPushNotificationsMuted,
+                  title: Text(
+                    Matrix.of(context).client.allPushNotificationsMuted
+                        ? L10n.of(context)!.enable_notifications
+                        : L10n.of(context)!.disable_notifications,
+                    style: Theme.of(context).textTheme.bodyLarge?.copyWith(
+                          color: Theme.of(context).colorScheme.onSurface,
+                        ),
+                  ),
+                  onChanged: (_) =>
+                      TwakeDialog.showFutureLoadingDialogFullScreen(
+                    future: () => Matrix.of(context)
+                        .client
+                        .setMuteAllPushNotifications(
+                          !Matrix.of(context).client.allPushNotificationsMuted,
+                        ),
+                  ),
+                ),
+                if (!Matrix.of(context).client.allPushNotificationsMuted) ...{
+                  const Divider(thickness: 1),
+                  ListTile(
+                    title: Text(
+                      L10n.of(context)!.pushRules,
+                      style: Theme.of(context).textTheme.bodyLarge?.copyWith(
+                            color: Theme.of(context).colorScheme.onSurface,
+                            fontWeight: FontWeight.w700,
+                          ),
+                    ),
+                  ),
+                  for (final item in NotificationSettingsItem.items)
+                    SwitchListTile.adaptive(
+                      value: controller.getNotificationSetting(item) ?? true,
+                      title: Text(
+                        item.title(context),
+                        style: Theme.of(context).textTheme.bodyLarge?.copyWith(
+                              color: Theme.of(context).colorScheme.onSurface,
+                            ),
+                      ),
+                      onChanged: (bool enabled) =>
+                          controller.setNotificationSetting(item, enabled),
+                    ),
+                },
+              ],
+            );
+          },
+        ),
+      ),
+    );
+  }
+}

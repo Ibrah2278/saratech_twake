@@ -1,0 +1,3504 @@
+{
+  "@@locale": "uk",
+  "@@last_modified": "2021-08-14 12:41:09.790615",
+  "about": "Про додаток",
+  "@about": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "accept": "Прийняти",
+  "@accept": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "acceptedTheInvitation": "👍 {username} прийняв запрошення",
+  "@acceptedTheInvitation": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "account": "Акаунт",
+  "@account": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "activatedEndToEndEncryption": "🔐 {username} увімкнув наскрізне шифрування",
+  "@activatedEndToEndEncryption": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "addGroupDescription": "Додати опис групи",
+  "@addGroupDescription": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "admin": "Адміністратор",
+  "@admin": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "alias": "псевдонім",
+  "@alias": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "answeredTheCall": "{senderName} відповідає на виклик",
+  "@answeredTheCall": {
+    "type": "text",
+    "placeholders": {
+      "senderName": {}
+    }
+  },
+  "anyoneCanJoin": "Будь-хто може приєднатись",
+  "@anyoneCanJoin": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "archive": "Архів",
+  "@archive": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "archivedRoom": "Заархівована кімната",
+  "@archivedRoom": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "areGuestsAllowedToJoin": "Чи дозволено гостям приєднуватись",
+  "@areGuestsAllowedToJoin": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "areYouSure": "Ви впевнені?",
+  "@areYouSure": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "askSSSSSign": "Для підпису ключа іншого користувача введіть свою парольну фразу або ключ відновлення.",
+  "@askSSSSSign": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "askVerificationRequest": "Прийняти цей запит на підтвердження від {username}?",
+  "@askVerificationRequest": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "banFromChat": "Заблокувати в бесіді",
+  "@banFromChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "banned": "Заблоковано",
+  "@banned": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "bannedUser": "{username} блокує {targetName}",
+  "@bannedUser": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "targetName": {}
+    }
+  },
+  "blockDevice": "Заблокувати пристрій",
+  "@blockDevice": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "cancel": "Скасувати",
+  "@cancel": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "changedTheChatAvatar": "{username} змінює аватар бесіди",
+  "@changedTheChatAvatar": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "changedTheChatDescriptionTo": "{username} змінює опис бесіди на: '{description}'",
+  "@changedTheChatDescriptionTo": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "description": {}
+    }
+  },
+  "changedTheChatNameTo": "{username} змінює назву бесіди на: '{chatname}'",
+  "@changedTheChatNameTo": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "chatname": {}
+    }
+  },
+  "changedTheChatPermissions": "{username} змінює права доступу бесіди",
+  "@changedTheChatPermissions": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "changedTheDisplaynameTo": "{username} змінює показуване ім'я на: '{displayname}'",
+  "@changedTheDisplaynameTo": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "displayname": {}
+    }
+  },
+  "changedTheGuestAccessRules": "{username} змінює правила гостьового доступу",
+  "@changedTheGuestAccessRules": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "changedTheGuestAccessRulesTo": "{username} змінює правила гостьового доступу на: {rules}",
+  "@changedTheGuestAccessRulesTo": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "rules": {}
+    }
+  },
+  "changedTheHistoryVisibility": "{username} змінює видимість історії",
+  "@changedTheHistoryVisibility": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "changedTheHistoryVisibilityTo": "{username} змінює видимість історії на: {rules}",
+  "@changedTheHistoryVisibilityTo": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "rules": {}
+    }
+  },
+  "changedTheJoinRules": "{username} змінює правила приєднання",
+  "@changedTheJoinRules": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "changedTheJoinRulesTo": "{username} змінює правила приєднання на: {joinRules}",
+  "@changedTheJoinRulesTo": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "joinRules": {}
+    }
+  },
+  "changedTheProfileAvatar": "{username} змінює аватар",
+  "@changedTheProfileAvatar": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "changedTheRoomAliases": "{username} змінює псевдоніми кімнати",
+  "@changedTheRoomAliases": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "changedTheRoomInvitationLink": "{username} змінює посилання для запрошення",
+  "@changedTheRoomInvitationLink": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "changeTheHomeserver": "Змінити домашній сервер",
+  "@changeTheHomeserver": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "changeTheme": "Змінити стиль",
+  "@changeTheme": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "changeTheNameOfTheGroup": "Змінити назву для чату",
+  "@changeTheNameOfTheGroup": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "changeWallpaper": "Змінити тло",
+  "@changeWallpaper": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "channelCorruptedDecryptError": "Шифрування було пошкоджено",
+  "@channelCorruptedDecryptError": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "chat": "Бесіда",
+  "@chat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "chatDetails": "Подробиці бесіди",
+  "@chatDetails": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "chooseAStrongPassword": "Виберіть надійний пароль",
+  "@chooseAStrongPassword": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "chooseAUsername": "Виберіть ім'я користувача",
+  "@chooseAUsername": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "close": "Закрити",
+  "@close": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "compareEmojiMatch": "Порівняйте емодзі",
+  "@compareEmojiMatch": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "compareNumbersMatch": "Порівняйте цифри",
+  "@compareNumbersMatch": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "confirm": "Підтвердити",
+  "@confirm": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "connect": "Під'єднатись",
+  "@connect": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "contactHasBeenInvitedToTheGroup": "Контакт був запрошений в групу",
+  "@contactHasBeenInvitedToTheGroup": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "copiedToClipboard": "Скопійовано в буфер обміну",
+  "@copiedToClipboard": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "copy": "Копіювати",
+  "@copy": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "couldNotDecryptMessage": "Помилка розшифрування повідомлення: {error}",
+  "@couldNotDecryptMessage": {
+    "type": "text",
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "create": "Створити",
+  "@create": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "createdTheChat": "💬 {username} створює бесіду",
+  "@createdTheChat": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "createNewGroup": "Створити нову групу",
+  "@createNewGroup": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "crossSigningEnabled": "Перехресне підписування увімкнено",
+  "@crossSigningEnabled": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "currentlyActive": "Зараз у мережі",
+  "@currentlyActive": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "darkTheme": "Темний",
+  "@darkTheme": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "dateAndTimeOfDay": "{timeOfDay}, {date}",
+  "@dateAndTimeOfDay": {
+    "type": "text",
+    "placeholders": {
+      "date": {},
+      "timeOfDay": {}
+    }
+  },
+  "dateWithoutYear": "{day}-{month}",
+  "@dateWithoutYear": {
+    "type": "text",
+    "placeholders": {
+      "month": {},
+      "day": {}
+    }
+  },
+  "dateWithYear": "{day}-{month}-{year}",
+  "@dateWithYear": {
+    "type": "text",
+    "placeholders": {
+      "year": {},
+      "month": {},
+      "day": {}
+    }
+  },
+  "delete": "Видалити",
+  "@delete": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "deleteMessage": "Видалити повідомлення",
+  "@deleteMessage": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "deny": "Відхилити",
+  "@deny": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "device": "Пристрій",
+  "@device": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "devices": "Пристрої",
+  "@devices": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "displaynameHasBeenChanged": "Показуване ім'я було змінено",
+  "@displaynameHasBeenChanged": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "editDisplayname": "Змінити показуване ім'я",
+  "@editDisplayname": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "emoteExists": "Емодзі вже існує!",
+  "@emoteExists": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "emoteInvalid": "Неприпустимий короткий код емодзі!",
+  "@emoteInvalid": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "emoteSettings": "Налаштування емодзі",
+  "@emoteSettings": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "emoteShortcode": "Короткий код для емодзі",
+  "@emoteShortcode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "emoteWarnNeedToPick": "Укажіть короткий код емодзі та зображення!",
+  "@emoteWarnNeedToPick": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "emptyChat": "Порожня бесіда",
+  "@emptyChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "enableEncryptionWarning": "Ви більше не зможете вимкнути шифрування. Ви впевнені?",
+  "@enableEncryptionWarning": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "encryption": "Шифрування",
+  "@encryption": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "encryptionNotEnabled": "Шифрування вимкнено",
+  "@encryptionNotEnabled": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "endedTheCall": "{senderName} завершує виклик",
+  "@endedTheCall": {
+    "type": "text",
+    "placeholders": {
+      "senderName": {}
+    }
+  },
+  "enterAGroupName": "Введіть назву групи",
+  "@enterAGroupName": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "enterYourHomeserver": "Введіть адресу домашнього сервера",
+  "@enterYourHomeserver": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "fileName": "Назва файлу",
+  "@fileName": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "fluffychat": "FluffyChat'",
+  "@fluffychat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "forward": "Переслати",
+  "@forward": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "friday": "П'ятниця",
+  "@friday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "fromJoining": "З моменту приєднання",
+  "@fromJoining": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "fromTheInvitation": "З моменту запрошення",
+  "@fromTheInvitation": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "group": "Група",
+  "@group": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "groupDescription": "Опис групи",
+  "@groupDescription": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "groupDescriptionHasBeenChanged": "Опис групи було змінено",
+  "@groupDescriptionHasBeenChanged": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "groupIsPublic": "Загальнодоступна група",
+  "@groupIsPublic": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "groupWith": "Група з {displayname}",
+  "@groupWith": {
+    "type": "text",
+    "placeholders": {
+      "displayname": {}
+    }
+  },
+  "guestsAreForbidden": "Гості не можуть приєднуватись",
+  "@guestsAreForbidden": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "guestsCanJoin": "Гості можуть приєднуватись",
+  "@guestsCanJoin": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "hasWithdrawnTheInvitationFor": "{username} відкликає запрошення для {targetName}",
+  "@hasWithdrawnTheInvitationFor": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "targetName": {}
+    }
+  },
+  "help": "Довідка",
+  "@help": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "id": "ID",
+  "@id": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "identity": "Ідентифікація",
+  "@identity": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "incorrectPassphraseOrKey": "Неправильна парольна фраза або ключ відновлення",
+  "@incorrectPassphraseOrKey": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "inviteContact": "Запросити контакт",
+  "@inviteContact": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "inviteContactToGroup": "Запросити контакт до {groupName}",
+  "@inviteContactToGroup": {
+    "type": "text",
+    "placeholders": {
+      "groupName": {}
+    }
+  },
+  "invited": "Запрошено",
+  "@invited": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "invitedUser": "📩 {username} запрошує {targetName}",
+  "@invitedUser": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "targetName": {}
+    }
+  },
+  "invitedUsersOnly": "Лише запрошені користувачі",
+  "@invitedUsersOnly": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "inviteText": "{username} запрошує вас у FluffyChat. \n1. Установіть FluffyChat: http://fluffychat.im \n2. Зареєструйтесь або увійдіть \n3. Відкрийте запрошувальне посилання: {link}",
+  "@inviteText": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "link": {}
+    }
+  },
+  "isTyping": "пише",
+  "@isTyping": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "joinedTheChat": "👋 {username} приєднується до бесіди",
+  "@joinedTheChat": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "keysCached": "Ключі кешовано",
+  "@keysCached": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "kicked": "👞 {username} вилучає {targetName}",
+  "@kicked": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "targetName": {}
+    }
+  },
+  "kickedAndBanned": "🙅 {username} вилучає та блокує {targetName}",
+  "@kickedAndBanned": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "targetName": {}
+    }
+  },
+  "kickFromChat": "Вилучити з бесіди",
+  "@kickFromChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "lastActiveAgo": "Остання активність: {localizedTimeShort}",
+  "@lastActiveAgo": {
+    "type": "text",
+    "placeholders": {
+      "localizedTimeShort": {}
+    }
+  },
+  "lastSeenLongTimeAgo": "Давно не було в мережі",
+  "@lastSeenLongTimeAgo": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "leave": "Вийти",
+  "@leave": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "leftTheChat": "Виходить з бесіди",
+  "@leftTheChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "license": "Ліцензія",
+  "@license": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "lightTheme": "Світлий",
+  "@lightTheme": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "loadCountMoreParticipants": "Завантажити ще {count} учасників",
+  "@loadCountMoreParticipants": {
+    "type": "text",
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "loadingPleaseWait": "Завантаження… Будь ласка, зачекайте.",
+  "@loadingPleaseWait": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "loadMore": "Завантажити ще…",
+  "@loadMore": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "login": "Увійти",
+  "@login": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "logInTo": "Увійти до {homeserver}",
+  "@logInTo": {
+    "type": "text",
+    "placeholders": {
+      "homeserver": {}
+    }
+  },
+  "logout": "Вийти",
+  "@logout": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "makeSureTheIdentifierIsValid": "Переконайтеся, що ідентифікатор дійсний",
+  "@makeSureTheIdentifierIsValid": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "messageWillBeRemovedWarning": "Повідомлення буде вилучено для всіх учасників",
+  "@messageWillBeRemovedWarning": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "moderator": "Модератор",
+  "@moderator": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "monday": "Понеділок",
+  "@monday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "muteChat": "Вимкнути чат",
+  "@muteChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "needPantalaimonWarning": "Майте на увазі, що на цей час вам потрібен Pantalaimon, щоб використовувати наскрізне шифрування.",
+  "@needPantalaimonWarning": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "newVerificationRequest": "Новий запит перевірки!",
+  "@newVerificationRequest": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "noEmotesFound": "Емоджі не знайдено. 😕",
+  "@noEmotesFound": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "noGoogleServicesWarning": "Схоже, на вашому телефоні немає служб Google. Це гарне рішення для вашої приватності! Щоб отримувати push-сповіщення у FluffyChat, ми радимо використовувати https://microg.org/ або https://unifiedpush.org/.",
+  "@noGoogleServicesWarning": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "none": "Нічого",
+  "@none": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "noPermission": "Немає прав доступу",
+  "@noPermission": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "noRoomsFound": "Кімнат не знайдено…",
+  "@noRoomsFound": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "ok": "Гаразд",
+  "@ok": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "onlineKeyBackupEnabled": "Резервне онлайн-копіювання ключів увімкнено",
+  "@onlineKeyBackupEnabled": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "oopsSomethingWentWrong": "Халепа, щось пішло не так…",
+  "@oopsSomethingWentWrong": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "openAppToReadMessages": "Відкрийте застосунок читання повідомлень",
+  "@openAppToReadMessages": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "openCamera": "Відкрити камеру",
+  "@openCamera": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "optionalGroupName": "(Необов’язково) Назва групи",
+  "@optionalGroupName": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "passphraseOrKey": "парольна фраза або ключ відновлення",
+  "@passphraseOrKey": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "password": "Пароль",
+  "@password": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "pickImage": "Вибрати зображення",
+  "@pickImage": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "play": "Відтворити {fileName}",
+  "@play": {
+    "type": "text",
+    "placeholders": {
+      "fileName": {}
+    }
+  },
+  "pleaseChooseAUsername": "Виберіть ім'я користувача",
+  "@pleaseChooseAUsername": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "pleaseEnterAMatrixIdentifier": "Введіть Matrix ID.",
+  "@pleaseEnterAMatrixIdentifier": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "pleaseEnterYourPassword": "Введіть свій пароль",
+  "@pleaseEnterYourPassword": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "pleaseEnterYourUsername": "Введіть своє ім'я користувача",
+  "@pleaseEnterYourUsername": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "publicRooms": "Загальнодоступні кімнати",
+  "@publicRooms": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "recording": "Записується",
+  "@recording": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "redactedAnEvent": "{username} змінює подію",
+  "@redactedAnEvent": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "reject": "Відхилити",
+  "@reject": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "rejectedTheInvitation": "{username} відхиляє запрошення",
+  "@rejectedTheInvitation": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "rejoin": "Приєднатися знову",
+  "@rejoin": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "remove": "Вилучити",
+  "@remove": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "removeAllOtherDevices": "Вилучити всі інші пристрої",
+  "@removeAllOtherDevices": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "removedBy": "Вилучено користувачем {username}",
+  "@removedBy": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "removeDevice": "Вилучити пристрій",
+  "@removeDevice": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "unbanFromChat": "Розблокувати у бесіді",
+  "@unbanFromChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "renderRichContent": "Показувати форматований вміст повідомлення",
+  "@renderRichContent": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reply": "Відповісти",
+  "@reply": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "requestPermission": "Запит дозволу",
+  "@requestPermission": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "roomHasBeenUpgraded": "Кімнату було оновлено",
+  "@roomHasBeenUpgraded": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "saturday": "Субота",
+  "@saturday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "seenByUser": "Переглянуто {username}",
+  "@seenByUser": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "seenByUserAndUser": "Переглянули {username} і {username2}",
+  "@seenByUserAndUser": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "username2": {}
+    }
+  },
+  "send": "Надіслати",
+  "@send": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sendAMessage": "Надіслати повідомлення",
+  "@sendAMessage": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sendFile": "Надіслати файл",
+  "@sendFile": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sendImage": "Надіслати зображення",
+  "@sendImage": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sentAFile": "📁 {username} надсилає файл",
+  "@sentAFile": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "sentAnAudio": "🎤 {username} надсилає аудіо",
+  "@sentAnAudio": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "sentAPicture": "🖼️ {username} надсилає зображення",
+  "@sentAPicture": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "sentASticker": "😊 {username} надсилає наліпку",
+  "@sentASticker": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "sentAVideo": "🎥 {username} надсилає відео",
+  "@sentAVideo": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "setGroupDescription": "Додати опис групи",
+  "@setGroupDescription": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "setInvitationLink": "Указати посилання для запрошення",
+  "@setInvitationLink": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "setStatus": "Указати статус",
+  "@setStatus": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "settings": "Налаштування",
+  "@settings": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "share": "Поділитися",
+  "@share": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sharedTheLocation": "{username} ділиться своїм місцеперебуванням",
+  "@sharedTheLocation": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "signUp": "Зареєструватися",
+  "@signUp": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "skip": "Пропустити",
+  "@skip": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sourceCode": "Джерельний код",
+  "@sourceCode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "statusExampleMessage": "Як справи сьогодні?",
+  "@statusExampleMessage": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "submit": "Надіслати",
+  "@submit": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sunday": "Неділя",
+  "@sunday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "systemTheme": "Системна",
+  "@systemTheme": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "theyDontMatch": "Вони відрізняються",
+  "@theyDontMatch": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "theyMatch": "Вони збігаються",
+  "@theyMatch": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "thisRoomHasBeenArchived": "Цю кімнату було заархівовано.",
+  "@thisRoomHasBeenArchived": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "thursday": "Четвер",
+  "@thursday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "title": "FluffyChat'",
+  "@title": {
+    "description": "Title for the application",
+    "type": "text",
+    "placeholders": {}
+  },
+  "tryToSendAgain": "Спробуйте надіслати ще раз",
+  "@tryToSendAgain": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tuesday": "Вівторок",
+  "@tuesday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "unbannedUser": "{username} розблоковує {targetName}",
+  "@unbannedUser": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "targetName": {}
+    }
+  },
+  "unblockDevice": "Розблокувати пристрій",
+  "@unblockDevice": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "unknownDevice": "Невідомий пристрій",
+  "@unknownDevice": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "unknownEncryptionAlgorithm": "Невідомий алгоритм шифрування",
+  "@unknownEncryptionAlgorithm": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "unknownEvent": "Невідома подія '{type}'",
+  "@unknownEvent": {
+    "type": "text",
+    "placeholders": {
+      "type": {}
+    }
+  },
+  "unmuteChat": "Увімкнути чат",
+  "@unmuteChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "userAndOthersAreTyping": "{username} та {count} інших пишуть",
+  "@userAndOthersAreTyping": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "count": {}
+    }
+  },
+  "userAndUserAreTyping": "{username} і {username2} пишуть",
+  "@userAndUserAreTyping": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "username2": {}
+    }
+  },
+  "userIsTyping": "{username} пише",
+  "@userIsTyping": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "userLeftTheChat": "🚪 {username} виходить з бесіди",
+  "@userLeftTheChat": {
+    "type": "text",
+    "placeholders": {
+      "username": {}
+    }
+  },
+  "username": "Ім'я користувача",
+  "@username": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "userSentUnknownEvent": "{username} надсилає подію {type}",
+  "@userSentUnknownEvent": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "type": {}
+    }
+  },
+  "verify": "Перевірити",
+  "@verify": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "verifyStart": "Почати перевірку",
+  "@verifyStart": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "verifySuccess": "Ви успішно перевірені!",
+  "@verifySuccess": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "verifyTitle": "Перевірка іншого облікового запису",
+  "@verifyTitle": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "videoCall": "Відеовиклик",
+  "@videoCall": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "visibilityOfTheChatHistory": "Видимість історії бесіди",
+  "@visibilityOfTheChatHistory": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "visibleForAllParticipants": "Видима для всіх учасників",
+  "@visibleForAllParticipants": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "visibleForEveryone": "Видима для всіх",
+  "@visibleForEveryone": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "voiceMessage": "Голосове повідомлення",
+  "@voiceMessage": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "waitingPartnerAcceptRequest": "Очікування прийняття запиту партнером…",
+  "@waitingPartnerAcceptRequest": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "waitingPartnerEmoji": "Очікування прийняття емоджі партнером…",
+  "@waitingPartnerEmoji": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "waitingPartnerNumbers": "Очікування прийняття чисел партнером…",
+  "@waitingPartnerNumbers": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "wallpaper": "Тло",
+  "@wallpaper": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "wednesday": "Середа",
+  "@wednesday": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "whoIsAllowedToJoinThisGroup": "Кому дозволено приєднуватися до цієї групи",
+  "@whoIsAllowedToJoinThisGroup": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "writeAMessage": "Написати повідомлення…",
+  "@writeAMessage": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "yes": "Так",
+  "@yes": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "you": "Ви",
+  "@you": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "youAreInvitedToThisChat": "Вас запрошують до цієї бесіди",
+  "@youAreInvitedToThisChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "youAreNoLongerParticipatingInThisChat": "Ви більше не берете участь у цій бесіді",
+  "@youAreNoLongerParticipatingInThisChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "youCannotInviteYourself": "Ви не можете запросити себе",
+  "@youCannotInviteYourself": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "youHaveBeenBannedFromThisChat": "Ви були заблоковані у цій бесіді",
+  "@youHaveBeenBannedFromThisChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "pushRules": "Правила сповіщень",
+  "@pushRules": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "notifications": "Сповіщення",
+  "@notifications": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "memberChanges": "Зміни учасників",
+  "@memberChanges": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "inviteForMe": "Запрошення для мене",
+  "@inviteForMe": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "enterAnEmailAddress": "Введіть адресу е-пошти",
+  "@enterAnEmailAddress": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "encrypted": "Зашифровано",
+  "@encrypted": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "enableEmotesGlobally": "Увімкнути пакунок емоджі глобально",
+  "@enableEmotesGlobally": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "emotePacks": "Набори емоджі для кімнати",
+  "@emotePacks": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "edit": "Редагувати",
+  "@edit": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "directChats": "Особисті бесіди",
+  "@directChats": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "deviceId": "ID пристрою",
+  "@deviceId": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "deleteAccount": "Видалити обліковий запис",
+  "@deleteAccount": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "deactivateAccountWarning": "Це деактивує ваш обліковий запис. Це неможливо скасувати! Ви впевнені?",
+  "@deactivateAccountWarning": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "containsUserName": "Містить ім’я користувача",
+  "@containsUserName": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "containsDisplayName": "Містить показуване ім’я",
+  "@containsDisplayName": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "changePassword": "Змінити пароль",
+  "@changePassword": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "changeDeviceName": "Змінити назву пристрою",
+  "@changeDeviceName": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "botMessages": "Повідомлення ботів",
+  "@botMessages": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "or": "Або",
+  "@or": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "setAsCanonicalAlias": "Установити основним псевдонімом",
+  "@setAsCanonicalAlias": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "verified": "Перевірений",
+  "@verified": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "blocked": "Заблоковано",
+  "@blocked": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "no": "Ні",
+  "@no": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sendOnEnter": "Надсилати натисканням Enter",
+  "@sendOnEnter": {},
+  "commandHint_ban": "Заблокувати цього користувача кімнати",
+  "@commandHint_ban": {
+    "type": "text",
+    "description": "Usage hint for the command /ban"
+  },
+  "commandHint_kick": "Вилучити цього користувача з цієї кімнати",
+  "@commandHint_kick": {
+    "type": "text",
+    "description": "Usage hint for the command /kick"
+  },
+  "commandHint_myroomavatar": "Встановіть зображення для цієї кімнати (від mxc-uri)",
+  "@commandHint_myroomavatar": {
+    "type": "text",
+    "description": "Usage hint for the command /myroomavatar"
+  },
+  "commandHint_myroomnick": "Укажіть показуване ім'я для цієї кімнати",
+  "@commandHint_myroomnick": {
+    "type": "text",
+    "description": "Usage hint for the command /myroomnick"
+  },
+  "commandMissing": "{command} не є командою.",
+  "@commandMissing": {
+    "type": "text",
+    "placeholders": {
+      "command": {}
+    },
+    "description": "State that {command} is not a valid /command."
+  },
+  "copyToClipboard": "Копіювати до буфера обміну",
+  "@copyToClipboard": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "createNewSpace": "Новий простір",
+  "@createNewSpace": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "enableEncryption": "Увімкнути шифрування",
+  "@enableEncryption": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "enterASpacepName": "Введіть назву простору",
+  "@enterASpacepName": {},
+  "ignoreListDescription": "Ви можете нехтувати користувачів, які вас турбують. Ви не зможете отримувати повідомлення або запрошення в кімнату від користувачів у вашому особистому списку нехтування.",
+  "@ignoreListDescription": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "joinRoom": "Приєднатися до кімнати",
+  "@joinRoom": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "mention": "Згадати",
+  "@mention": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "next": "Далі",
+  "@next": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "noConnectionToTheServer": "Немає з'єднання з сервером",
+  "@noConnectionToTheServer": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareYourInviteLink": "Поділіться своїм посиланням запрошення",
+  "@shareYourInviteLink": {},
+  "typeInInviteLinkManually": "Введіть посилання запрошення власноруч...",
+  "@typeInInviteLinkManually": {},
+  "scanQrCode": "Сканувати QR-код",
+  "@scanQrCode": {},
+  "noPasswordRecoveryDescription": "Ви ще не додали спосіб відновлення пароля.",
+  "@noPasswordRecoveryDescription": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "numUsersTyping": "{count} користувачів пишуть",
+  "@numUsersTyping": {
+    "type": "text",
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "online": "Онлайн",
+  "@online": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "oopsPushError": "Дідько! На жаль, сталася помилка під час налаштування push-сповіщень.",
+  "@oopsPushError": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "passwordForgotten": "Забули пароль",
+  "@passwordForgotten": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "pleaseChoose": "Будь ласка, виберіть",
+  "@pleaseChoose": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "pleaseEnter4Digits": "Введіть 4 цифри або залиште порожнім, щоб вимкнути блокування застосунку.",
+  "@pleaseEnter4Digits": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "redactMessage": "Усунути повідомлення",
+  "@redactMessage": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "register": "Зареєструватися",
+  "@register": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "reportMessage": "Поскаржитися на повідомлення",
+  "@reportMessage": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "replaceRoomWithNewerVersion": "Замінити кімнату новішою версією",
+  "@replaceRoomWithNewerVersion": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sendAudio": "Надіслати аудіо",
+  "@sendAudio": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "setCustomEmotes": "Установити користувацькі емоджі",
+  "@setCustomEmotes": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "weSentYouAnEmail": "Ми надіслали вам електронний лист",
+  "@weSentYouAnEmail": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "wipeChatBackup": "Стерти резервну копію бесіди, щоб створити новий ключ відновлення?",
+  "@wipeChatBackup": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "addToSpace": "Додати простір",
+  "@addToSpace": {},
+  "roomVersion": "Версія кімнати",
+  "@roomVersion": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "editChatPermissions": "Редагувати дозволи бесіди",
+  "@editChatPermissions": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "iHaveClickedOnLink": "Мною виконано перехід за посиланням",
+  "@iHaveClickedOnLink": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "startedACall": "{senderName} розпочинає виклик",
+  "@startedACall": {
+    "type": "text",
+    "placeholders": {
+      "senderName": {}
+    }
+  },
+  "appLock": "Блокування застосунку",
+  "@appLock": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "commandInvalid": "Неприпустима команда",
+  "@commandInvalid": {
+    "type": "text"
+  },
+  "extremeOffensive": "Украй образливий",
+  "@extremeOffensive": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "howOffensiveIsThisContent": "Наскільки образливий цей вміст?",
+  "@howOffensiveIsThisContent": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "participant": "Паралермант",
+  "@participant": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "addEmail": "Додати е-пошту",
+  "@addEmail": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "ignore": "Нехтувати",
+  "@ignore": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "fontSize": "Розмір шрифту",
+  "@fontSize": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "badServerVersionsException": "Домашній сервер підтримує такі версії специфікацій:\n{serverVersions}\nАле цей застосунок підтримує лише {supportedVersions}",
+  "@badServerVersionsException": {
+    "type": "text",
+    "placeholders": {
+      "serverVersions": {},
+      "supportedVersions": {}
+    }
+  },
+  "areYouSureYouWantToLogout": "Ви впевнені, що хочете вийти?",
+  "@areYouSureYouWantToLogout": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "badServerLoginTypesException": "Домашній сервер підтримує такі типи входу:\n{serverVersions}\nАле цей застосунок підтримує лише:\n{supportedVersions}",
+  "@badServerLoginTypesException": {
+    "type": "text",
+    "placeholders": {
+      "serverVersions": {},
+      "supportedVersions": {}
+    }
+  },
+  "all": "Усі",
+  "@all": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "allChats": "Усі бесіди",
+  "@allChats": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "commandHint_join": "Приєднатися до цієї кімнати",
+  "@commandHint_join": {
+    "type": "text",
+    "description": "Usage hint for the command /join"
+  },
+  "chats": "Бесіди",
+  "@chats": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "changeYourAvatar": "Змінити аватар",
+  "@changeYourAvatar": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "link": "Посилання",
+  "@link": {},
+  "security": "Безпека",
+  "@security": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sendSticker": "Надіслати наліпку",
+  "@sendSticker": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "seenByUserAndCountOthers": "{count, plural, other{Переглянули {username} і {count} інших}}",
+  "@seenByUserAndCountOthers": {
+    "type": "text",
+    "placeholders": {
+      "username": {},
+      "count": {}
+    }
+  },
+  "errorObtainingLocation": "Помилка під час отримання розташування: {error}",
+  "@errorObtainingLocation": {
+    "type": "text",
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "hideRedactedEvents": "Сховати змінені події",
+  "@hideRedactedEvents": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "synchronizingPleaseWait": "Синхронізація… Будь ласка, зачекайте.",
+  "@synchronizingPleaseWait": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "noMatrixServer": "{server1} не є сервером matrix, використовувати {server2} натомість?",
+  "@noMatrixServer": {
+    "type": "text",
+    "placeholders": {
+      "server1": {},
+      "server2": {}
+    }
+  },
+  "reason": "Причина",
+  "@reason": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "defaultPermissionLevel": "Типовий рівень дозволів",
+  "@defaultPermissionLevel": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sendAsText": "Надіслати як текст",
+  "@sendAsText": {
+    "type": "text"
+  },
+  "saveFile": "Зберегти файл",
+  "@saveFile": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "autoplayImages": "Автоматично відтворювати анімовані наліпки та емоджі",
+  "@autoplayImages": {
+    "type": "text",
+    "placeholder": {}
+  },
+  "pleaseChooseAPasscode": "Виберіть код доступу",
+  "@pleaseChooseAPasscode": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "pleaseClickOnLink": "Натисніть на посилання в електронному листі, а потім продовжуйте.",
+  "@pleaseClickOnLink": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "toggleUnread": "Позначити прочитаним/непрочитаним",
+  "@toggleUnread": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "transferFromAnotherDevice": "Перенесення з іншого пристрою",
+  "@transferFromAnotherDevice": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sendMessages": "Надсилати повідомлення",
+  "@sendMessages": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sendOriginal": "Надіслати оригінал",
+  "@sendOriginal": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "whoCanPerformWhichAction": "Хто і яку дію може виконувати",
+  "@whoCanPerformWhichAction": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "whyDoYouWantToReportThis": "Чому ви хочете поскаржитися?",
+  "@whyDoYouWantToReportThis": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "messages": "Повідомленням",
+  "@messages": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "newChat": "Нова бесіда",
+  "@newChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "everythingReady": "Усе готово!",
+  "@everythingReady": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "homeserver": "Домашній сервер",
+  "@homeserver": {},
+  "goToTheNewRoom": "Перейти до нової кімнати",
+  "@goToTheNewRoom": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "groups": "Групи",
+  "@groups": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "inoffensive": "Необразливий",
+  "@inoffensive": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "noEncryptionForPublicRooms": "Активувати шифрування можна лише тоді, коли кімната більше не буде загальнодоступною.",
+  "@noEncryptionForPublicRooms": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "chatHasBeenAddedToThisSpace": "Бесіду додано до цього простору",
+  "@chatHasBeenAddedToThisSpace": {},
+  "chatBackupDescription": "Ваші старі повідомлення захищені ключем відновлення. Переконайтеся, що ви не втратите його.",
+  "@chatBackupDescription": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "chatBackup": "Резервне копіювання бесіди",
+  "@chatBackup": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "yourChatBackupHasBeenSetUp": "Резервне копіювання бесіди налаштовано.",
+  "@yourChatBackupHasBeenSetUp": {},
+  "clearArchive": "Очистити архів",
+  "@clearArchive": {},
+  "commandHint_html": "Надіслати текст у форматі HTML",
+  "@commandHint_html": {
+    "type": "text",
+    "description": "Usage hint for the command /html"
+  },
+  "yourUserId": "Ваш ID користувача:",
+  "@yourUserId": {},
+  "commandHint_invite": "Запросіть цього користувача до цієї кімнати",
+  "@commandHint_invite": {
+    "type": "text",
+    "description": "Usage hint for the command /invite"
+  },
+  "commandHint_leave": "Вийти з цієї кімнати",
+  "@commandHint_leave": {
+    "type": "text",
+    "description": "Usage hint for the command /leave"
+  },
+  "commandHint_me": "Опишіть себе",
+  "@commandHint_me": {
+    "type": "text",
+    "description": "Usage hint for the command /me"
+  },
+  "hideUnknownEvents": "Сховати невідомі події",
+  "@hideUnknownEvents": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "ignoredUsers": "Нехтувані користувачі",
+  "@ignoredUsers": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "ignoreUsername": "Нехтувати ім'я користувача",
+  "@ignoreUsername": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "loginWith": "Увійти за допомогою {brand}",
+  "@loginWith": {
+    "type": "text",
+    "placeholders": {
+      "brand": {}
+    }
+  },
+  "obtainingLocation": "Отримання розташування…",
+  "@obtainingLocation": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "offensive": "Образливий",
+  "@offensive": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "offline": "Офлайн",
+  "@offline": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "addAccount": "Додати обліковий запис",
+  "@addAccount": {},
+  "enableMultiAccounts": "(БЕТА) Увімкнути кілька облікових записів на цьому пристрої",
+  "@enableMultiAccounts": {},
+  "openInMaps": "Відкрити в картах",
+  "@openInMaps": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "serverRequiresEmail": "Цей сервер потребує перевірки вашої адресу е-пошти для реєстрації.",
+  "@serverRequiresEmail": {},
+  "pleaseFollowInstructionsOnWeb": "Виконайте вказівки вебсайту та торкніться далі.",
+  "@pleaseFollowInstructionsOnWeb": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sendVideo": "Надіслати відео",
+  "@sendVideo": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "removeYourAvatar": "Вилучити свій аватар",
+  "@removeYourAvatar": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "unpin": "Відкріпити",
+  "@unpin": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "setPermissionsLevel": "Указати рівні дозволів",
+  "@setPermissionsLevel": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "shareLocation": "Поділитися місцеперебуванням",
+  "@shareLocation": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "singlesignon": "Єдиний вхід",
+  "@singlesignon": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "tooManyRequestsWarning": "Забагато запитів. Спробуйте пізніше!",
+  "@tooManyRequestsWarning": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "unavailable": "Недоступний",
+  "@unavailable": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "unreadChats": "{unreadCount, plural, =1{1 непрочитана бесіда} few{{unreadCount} непрочитані бесіди} many{{unreadCount} непрочитаних бесід} other{{unreadCount} непрочитані бесіди}}",
+  "@unreadChats": {
+    "type": "text",
+    "placeholders": {
+      "unreadCount": {}
+    }
+  },
+  "withTheseAddressesRecoveryDescription": "За допомогою цих адрес ви можете відновити свій пароль.",
+  "@withTheseAddressesRecoveryDescription": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "privacy": "Приватність",
+  "@privacy": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "search": "Пошук",
+  "@search": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "sentCallInformations": "{senderName} надсилає відомості про виклик",
+  "@sentCallInformations": {
+    "type": "text",
+    "placeholders": {
+      "senderName": {}
+    }
+  },
+  "discover": "Огляд",
+  "@discover": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "cantOpenUri": "Не вдалося відкрити URI {uri}",
+  "@cantOpenUri": {
+    "type": "text",
+    "placeholders": {
+      "uri": {}
+    }
+  },
+  "contentHasBeenReported": "Скаргу на вміст надіслано адміністраторам сервера",
+  "@contentHasBeenReported": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "commandHint_op": "Укажіть рівень повноважень цього користувача (типово: 50)",
+  "@commandHint_op": {
+    "type": "text",
+    "description": "Usage hint for the command /op"
+  },
+  "commandHint_plain": "Надіслати неформатований текст",
+  "@commandHint_plain": {
+    "type": "text",
+    "description": "Usage hint for the command /plain"
+  },
+  "commandHint_react": "Надіслати відповідь як реакцію",
+  "@commandHint_react": {
+    "type": "text",
+    "description": "Usage hint for the command /react"
+  },
+  "commandHint_send": "Надіслати текст",
+  "@commandHint_send": {
+    "type": "text",
+    "description": "Usage hint for the command /send"
+  },
+  "commandHint_unban": "Розблокувати цього користувача у цій кімнаті",
+  "@commandHint_unban": {
+    "type": "text",
+    "description": "Usage hint for the command /unban"
+  },
+  "configureChat": "Налаштувати бесіду",
+  "@configureChat": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "editBlockedServers": "Редагувати заблоковані сервери",
+  "@editBlockedServers": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "showPassword": "Показати пароль",
+  "@showPassword": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "editRoomAliases": "Змінити псевдоніми кімнати",
+  "@editRoomAliases": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "editRoomAvatar": "Змінити аватар кімнати",
+  "@editRoomAvatar": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "passwordHasBeenChanged": "Пароль змінено",
+  "@passwordHasBeenChanged": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "passwordRecovery": "Відновлення пароля",
+  "@passwordRecovery": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "people": "Люди",
+  "@people": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "pin": "Закріпити",
+  "@pin": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "pleaseEnterYourPin": "Введіть свій PIN-код",
+  "@pleaseEnterYourPin": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "spaceName": "Назва простору",
+  "@spaceName": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "warning": "Попередження!",
+  "@warning": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "yourPublicKey": "Ваш відкритий ключ",
+  "@yourPublicKey": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "spaceIsPublic": "Простір загальнодоступний",
+  "@spaceIsPublic": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "status": "Статус",
+  "@status": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "unverified": "Неперевірений",
+  "@unverified": {},
+  "locationDisabledNotice": "Служби визначення місцеположення вимкнені. Увімкніть їх, щоб могти надавати доступ до вашого місцеположення.",
+  "@locationDisabledNotice": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "locationPermissionDeniedNotice": "Дозвіл на розташування відхилено. Надайте можливість ділитися своїм місцеперебуванням.",
+  "@locationPermissionDeniedNotice": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "oneClientLoggedOut": "На одному з ваших клієнтів виконано вихід із системи",
+  "@oneClientLoggedOut": {},
+  "bundleName": "Назва вузла",
+  "@bundleName": {},
+  "toggleFavorite": "Перемикнути вибране",
+  "@toggleFavorite": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "removeFromBundle": "Вилучити з цього вузла",
+  "@removeFromBundle": {},
+  "toggleMuted": "Увімкнути/вимкнути звук",
+  "@toggleMuted": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "editBundlesForAccount": "Змінити вузол для цього облікового запису",
+  "@editBundlesForAccount": {},
+  "addToBundle": "Додати до вузлів",
+  "@addToBundle": {},
+  "pleaseEnterValidEmail": "Будь ласка, введіть чинну адресу е-пошти.",
+  "@pleaseEnterValidEmail": {},
+  "passwordsDoNotMatch": "Паролі не співпадають!",
+  "@passwordsDoNotMatch": {},
+  "repeatPassword": "Повторити пароль",
+  "@repeatPassword": {},
+  "pleaseChooseAtLeastChars": "Будь ласка, виберіть принаймні {min} символів.",
+  "@pleaseChooseAtLeastChars": {
+    "type": "text",
+    "placeholders": {
+      "min": {}
+    }
+  },
+  "messageInfo": "Відомості про повідомлення",
+  "@messageInfo": {},
+  "time": "Час",
+  "@time": {},
+  "messageType": "Тип повідомлення",
+  "@messageType": {},
+  "openGallery": "Відкрити галерею",
+  "@openGallery": {},
+  "sender": "Відправник",
+  "@sender": {},
+  "addToSpaceDescription": "Виберіть простір, щоб додати до нього цю бесіду.",
+  "@addToSpaceDescription": {},
+  "loginWithOneClick": "Увійти одним натисканням",
+  "@loginWithOneClick": {},
+  "removeFromSpace": "Вилучити з простору",
+  "@removeFromSpace": {},
+  "start": "Почати",
+  "@start": {},
+  "commandHint_discardsession": "Відкинути сеанс",
+  "@commandHint_discardsession": {
+    "type": "text",
+    "description": "Usage hint for the command /discardsession"
+  },
+  "commandHint_clearcache": "Очистити кеш",
+  "@commandHint_clearcache": {
+    "type": "text",
+    "description": "Usage hint for the command /clearcache"
+  },
+  "commandHint_create": "Створіть порожню групову бесіду\nВикористовуйте --no-encryption, щоб вимкнути шифрування",
+  "@commandHint_create": {
+    "type": "text",
+    "description": "Usage hint for the command /create"
+  },
+  "commandHint_dm": "Початок особистої бесіди\nВикористовуйте --no-encryption, що вимкнути шифрування",
+  "@commandHint_dm": {
+    "type": "text",
+    "description": "Usage hint for the command /dm"
+  },
+  "openVideoCamera": "Відкрити камеру для відео",
+  "@openVideoCamera": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "addToStory": "Додати до історії",
+  "@addToStory": {},
+  "publish": "Опублікувати",
+  "@publish": {},
+  "whoCanSeeMyStories": "Хто може бачити мої історії?",
+  "@whoCanSeeMyStories": {},
+  "unsubscribeStories": "Скасувати підписку на історії",
+  "@unsubscribeStories": {},
+  "thisUserHasNotPostedAnythingYet": "Цей користувач ще нічого не опублікував у своїй історії",
+  "@thisUserHasNotPostedAnythingYet": {},
+  "yourStory": "Ваша історія",
+  "@yourStory": {},
+  "replyHasBeenSent": "Відповідь надіслано",
+  "@replyHasBeenSent": {},
+  "videoWithSize": "Відео ({size})",
+  "@videoWithSize": {
+    "type": "text",
+    "placeholders": {
+      "size": {}
+    }
+  },
+  "storyFrom": "Історія за {date}: \n{body}",
+  "@storyFrom": {
+    "type": "text",
+    "placeholders": {
+      "date": {},
+      "body": {}
+    }
+  },
+  "whoCanSeeMyStoriesDesc": "Зауважте, що у вашій історії люди можуть бачити та зв’язуватися одне з одним.",
+  "@whoCanSeeMyStoriesDesc": {},
+  "whatIsGoingOn": "Що відбувається?",
+  "@whatIsGoingOn": {},
+  "addDescription": "Додати опис",
+  "@addDescription": {},
+  "bubbleSize": "Розмір бульбашки",
+  "@bubbleSize": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "iUnderstand": "Я розумію",
+  "@iUnderstand": {},
+  "storyPrivacyWarning": "Зверніть увагу, що люди можуть бачити та зв'язуватися один з одним у вашій історії. Ваші історії будуть видимі впродовж 24 годин, але немає жодної гарантії, що вони будуть видалені з усіх пристроїв і серверів.",
+  "@storyPrivacyWarning": {},
+  "dismiss": "Відхилити",
+  "@dismiss": {},
+  "markAsRead": "Позначити прочитаним",
+  "@markAsRead": {},
+  "reportUser": "Поскаржився на користувача",
+  "@reportUser": {},
+  "openChat": "Відкрити бесіду",
+  "@openChat": {},
+  "matrixWidgets": "Віджети Matrix",
+  "@matrixWidgets": {},
+  "reactedWith": "{sender} реагує з {reaction}",
+  "@reactedWith": {
+    "type": "text",
+    "placeholders": {
+      "sender": {},
+      "reaction": {}
+    }
+  },
+  "emojis": "Емоджі",
+  "@emojis": {},
+  "confirmEventUnpin": "Ви впевнені, що бажаєте назавжди відкріпите подію?",
+  "@confirmEventUnpin": {},
+  "placeCall": "Здійснити виклик",
+  "@placeCall": {},
+  "unsupportedAndroidVersion": "Непідтримувана версія Android",
+  "@unsupportedAndroidVersion": {},
+  "voiceCall": "Голосовий виклик",
+  "@voiceCall": {},
+  "unsupportedAndroidVersionLong": "Для цієї функції потрібна новіша версія Android. Перевірте наявність оновлень або підтримку Lineage OS.",
+  "@unsupportedAndroidVersionLong": {},
+  "videoCallsBetaWarning": "Зауважте, що відеовиклики на ранньому етапі розробки. Вони можуть працювати не так, як очікувалося, або взагалі не працювати на всіх платформах.",
+  "@videoCallsBetaWarning": {},
+  "emailOrUsername": "Електронна адреса або ім’я користувача",
+  "@emailOrUsername": {},
+  "experimentalVideoCalls": "Експериментальні відеовиклики",
+  "@experimentalVideoCalls": {},
+  "switchToAccount": "Перемкнутися на обліковий запис {number}",
+  "@switchToAccount": {
+    "type": "number",
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "nextAccount": "Наступний обліковий запис",
+  "@nextAccount": {},
+  "previousAccount": "Попередній обліковий запис",
+  "@previousAccount": {},
+  "editWidgets": "Редагувати віджети",
+  "@editWidgets": {},
+  "addWidget": "Додати віджет",
+  "@addWidget": {},
+  "widgetVideo": "Відео",
+  "@widgetVideo": {},
+  "widgetCustom": "Користувацький",
+  "@widgetCustom": {},
+  "widgetName": "Назва",
+  "@widgetName": {},
+  "widgetNameError": "Укажіть коротку назву.",
+  "@widgetNameError": {},
+  "widgetEtherpad": "Текстова примітка",
+  "@widgetEtherpad": {},
+  "widgetJitsi": "Jitsi Meet'",
+  "@widgetJitsi": {},
+  "widgetUrlError": "Це недійсна URL-адреса.",
+  "@widgetUrlError": {},
+  "errorAddingWidget": "Помилка додавання віджета.",
+  "@errorAddingWidget": {},
+  "separateChatTypes": "Розділіть особисті бесіди та групи",
+  "@separateChatTypes": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "showDirectChatsInSpaces": "Показувати пов'язані особисті бесіди у просторах",
+  "@showDirectChatsInSpaces": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "youInvitedBy": "📩 Ви були запрошені {user}",
+  "@youInvitedBy": {
+    "placeholders": {
+      "user": {}
+    }
+  },
+  "youAcceptedTheInvitation": "👍 Ви погодилися на запрошення",
+  "@youAcceptedTheInvitation": {},
+  "youRejectedTheInvitation": "Ви відхилили запрошення",
+  "@youRejectedTheInvitation": {},
+  "youHaveWithdrawnTheInvitationFor": "Ви відкликали запрошення для {user}",
+  "@youHaveWithdrawnTheInvitationFor": {
+    "placeholders": {
+      "user": {}
+    }
+  },
+  "youBannedUser": "Ви заблокували {user}",
+  "@youBannedUser": {
+    "placeholders": {
+      "user": {}
+    }
+  },
+  "youKickedAndBanned": "🙅 Ви вилучили й заблокували {user}",
+  "@youKickedAndBanned": {
+    "placeholders": {
+      "user": {}
+    }
+  },
+  "youJoinedTheChat": "Ви приєдналися до бесіди",
+  "@youJoinedTheChat": {},
+  "youKicked": "👞 Ви вилучили {user}",
+  "@youKicked": {
+    "placeholders": {
+      "user": {}
+    }
+  },
+  "youUnbannedUser": "Ви розблокували {user}",
+  "@youUnbannedUser": {
+    "placeholders": {
+      "user": {}
+    }
+  },
+  "youInvitedUser": "📩 Ви запросили {user}",
+  "@youInvitedUser": {
+    "placeholders": {
+      "user": {}
+    }
+  },
+  "noEmailWarning": "Введіть справжню адресу електронної пошти. В іншому випадку ви не зможете скинути пароль. Якщо ви цього не хочете, торкніться кнопки ще раз, щоб продовжити.",
+  "@noEmailWarning": {},
+  "saveKeyManuallyDescription": "Збережіть цей ключ вручну, запустивши діалогове вікно спільного доступу до системи або буфер обміну.",
+  "@saveKeyManuallyDescription": {},
+  "storeInAndroidKeystore": "Зберегти в Android KeyStore",
+  "@storeInAndroidKeystore": {},
+  "storeInAppleKeyChain": "Зберегти в Apple KeyChain",
+  "@storeInAppleKeyChain": {},
+  "storeSecurlyOnThisDevice": "Зберегти безпечно на цей пристрій",
+  "@storeSecurlyOnThisDevice": {},
+  "pleaseEnterRecoveryKeyDescription": "Щоб розблокувати старі повідомлення, введіть ключ відновлення, згенерований у попередньому сеансі. Ваш ключ відновлення це НЕ ваш пароль.",
+  "@pleaseEnterRecoveryKeyDescription": {},
+  "pleaseEnterRecoveryKey": "Введіть ключ відновлення:",
+  "@pleaseEnterRecoveryKey": {},
+  "recoveryKey": "Ключ відновлення",
+  "@recoveryKey": {},
+  "recoveryKeyLost": "Ключ відновлення втрачено?",
+  "@recoveryKeyLost": {},
+  "enableAutoBackups": "Увімкнути автоматичне резервне копіювання",
+  "@enableAutoBackups": {},
+  "users": "Користувачі",
+  "@users": {},
+  "stories": "Історії",
+  "@stories": {},
+  "unlockOldMessages": "Розблокувати старі повідомлення",
+  "@unlockOldMessages": {},
+  "storeInSecureStorageDescription": "Збережіть ключ відновлення в безпечному сховищі цього пристрою.",
+  "@storeInSecureStorageDescription": {},
+  "countFiles": "{count} файлів",
+  "@countFiles": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "hydrate": "Відновлення з файлу резервної копії",
+  "@hydrate": {},
+  "hydrateTorLong": "Минулого разу ви експортували свій сеанс із TOR? Швидко імпортуйте його та продовжуйте спілкування.",
+  "@hydrateTorLong": {},
+  "indexedDbErrorTitle": "Проблеми приватного режиму",
+  "@indexedDbErrorTitle": {},
+  "indexedDbErrorLong": "На жаль, сховище повідомлень не ввімкнуто у приватному режимі типово.\nВідкрийте\n - about:config\n - установіть для dom.indexedDB.privateBrowsing.enabled значення true\nІнакше запустити FluffyChat буде неможливо.",
+  "@indexedDbErrorLong": {},
+  "dehydrate": "Експортувати сеанс та очистити пристрій",
+  "@dehydrate": {},
+  "dehydrateWarning": "Цю дію не можна скасувати. Переконайтеся, що ви безпечно зберігаєте файл резервної копії.",
+  "@dehydrateWarning": {},
+  "dehydrateShare": "Це ваш приватний експорт FluffyChat. Переконайтеся, що ви не втратите його та зберігайте його приватно.",
+  "@dehydrateShare": {},
+  "dehydrateTor": "Користувачі TOR: експорт сеансу",
+  "@dehydrateTor": {},
+  "dehydrateTorLong": "Для користувачів TOR рекомендується експортувати сеанс перед закриттям вікна.",
+  "@dehydrateTorLong": {},
+  "hydrateTor": "Користувачі TOR: імпорт експортованого сеансу",
+  "@hydrateTor": {},
+  "user": "Користувач",
+  "@user": {},
+  "custom": "Користувацький",
+  "@custom": {},
+  "updateAvailable": "Доступне оновлення Twake Chat",
+  "@updateAvailable": {},
+  "updateNow": "Почати оновлення у фоновому режимі",
+  "@updateNow": {},
+  "supposedMxid": "Це має бути {mxid}",
+  "@supposedMxid": {
+    "type": "text",
+    "placeholders": {
+      "mxid": {}
+    }
+  },
+  "confirmMatrixId": "Підтвердьте свій Matrix ID, щоб видалити свій обліковий запис.",
+  "@confirmMatrixId": {},
+  "commandHint_markasgroup": "Позначити групою",
+  "@commandHint_markasgroup": {},
+  "commandHint_markasdm": "Позначити кімнатою особистого спілкування",
+  "@commandHint_markasdm": {},
+  "whyIsThisMessageEncrypted": "Чому це повідомлення нечитабельне?",
+  "@whyIsThisMessageEncrypted": {},
+  "noKeyForThisMessage": "Це може статися, якщо повідомлення було надіслано до того, як ви ввійшли у свій обліковий запис на цьому пристрої.\n\nТакож можливо, що відправник заблокував ваш пристрій або щось пішло не так з під'єднанням до інтернету.\n\nЧи можете ви прочитати повідомлення на іншому сеансі? Тоді ви зможете перенести повідомлення з нього! Перейдіть до Налаштування > Пристрої та переконайтеся, що ваші пристрої перевірили один одного. Коли ви відкриєте кімнату наступного разу й обидва сеанси будуть на активні, ключі будуть передані автоматично.\n\nВи ж не хочете втрачати ключі після виходу або зміни пристроїв? Переконайтеся, що ви ввімкнули резервне копіювання бесід у налаштуваннях.",
+  "@noKeyForThisMessage": {},
+  "foregroundServiceRunning": "Це сповіщення з'являється під час роботи основної служби.",
+  "@foregroundServiceRunning": {},
+  "screenSharingTitle": "спільний доступ до екрана",
+  "@screenSharingTitle": {},
+  "callingPermissions": "Дозволи на виклик",
+  "@callingPermissions": {},
+  "callingAccount": "Обліковий запис для виклику",
+  "@callingAccount": {},
+  "callingAccountDetails": "Дозволяє FluffyChat використовувати основний застосунок Android для набору номера.",
+  "@callingAccountDetails": {},
+  "appearOnTop": "З'являтися зверху",
+  "@appearOnTop": {},
+  "appearOnTopDetails": "Дозволяє застосунку показуватися зверху (не потрібно, якщо Fluffychat вже налаштований обліковим записом для викликів)",
+  "@appearOnTopDetails": {},
+  "newGroup": "Нова група",
+  "@newGroup": {},
+  "newSpace": "Новий простір",
+  "@newSpace": {},
+  "enterSpace": "Увійти в простір",
+  "@enterSpace": {},
+  "enterRoom": "Увійти в кімнату",
+  "@enterRoom": {},
+  "otherCallingPermissions": "Мікрофон, камера та інші дозволи FluffyChat",
+  "@otherCallingPermissions": {},
+  "allSpaces": "Усі простори",
+  "@allSpaces": {},
+  "screenSharingDetail": "Ви ділитеся своїм екраном FuffyChat",
+  "@screenSharingDetail": {},
+  "numChats": "{number} бесід",
+  "@numChats": {
+    "type": "number",
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "hideUnimportantStateEvents": "Сховати неважливі державні свята",
+  "@hideUnimportantStateEvents": {},
+  "doNotShowAgain": "Не показувати знову",
+  "@doNotShowAgain": {},
+  "commandHint_cuddle": "Надіслати пригортайку",
+  "@commandHint_cuddle": {},
+  "googlyEyesContent": "{senderName} надсилає вам гугл-очі",
+  "@googlyEyesContent": {
+    "type": "text",
+    "placeholders": {
+      "senderName": {}
+    }
+  },
+  "commandHint_googly": "Надіслати кілька гугл-очей",
+  "@commandHint_googly": {},
+  "commandHint_hug": "Надіслати обійми",
+  "@commandHint_hug": {},
+  "cuddleContent": "{senderName} пригортається до вас",
+  "@cuddleContent": {
+    "type": "text",
+    "placeholders": {
+      "senderName": {}
+    }
+  },
+  "hugContent": "{senderName} обіймає вас",
+  "@hugContent": {
+    "type": "text",
+    "placeholders": {
+      "senderName": {}
+    }
+  },
+  "wasDirectChatDisplayName": "Порожня бесіда (раніше {oldDisplayName})",
+  "@wasDirectChatDisplayName": {
+    "type": "text",
+    "placeholders": {
+      "oldDisplayName": {}
+    }
+  },
+  "startFirstChat": "Розпочніть свою першу бесіду",
+  "@startFirstChat": {},
+  "newSpaceDescription": "Простори дозволяють об'єднувати ваші бесіди та створювати приватні або загальнодоступні спільноти.",
+  "@newSpaceDescription": {},
+  "encryptThisChat": "Зашифрувати цю бесіду",
+  "@encryptThisChat": {},
+  "endToEndEncryption": "Наскрізне шифрування",
+  "@endToEndEncryption": {},
+  "disableEncryptionWarning": "З міркувань безпеки ви не можете вимкнути шифрування в бесіді, ув якій воно було ввімкнене раніше.",
+  "@disableEncryptionWarning": {},
+  "sorryThatsNotPossible": "Вибачте... це неможливо",
+  "@sorryThatsNotPossible": {},
+  "deviceKeys": "Ключі пристрою:",
+  "@deviceKeys": {},
+  "noSearchResult": "Немає відповідних результатів пошуку.",
+  "@noSearchResult": {},
+  "letsStart": "Розпочнімо",
+  "@letsStart": {},
+  "enterInviteLinkOrMatrixId": "Введіть запрошувальне посилання або Matrix ID...",
+  "@enterInviteLinkOrMatrixId": {},
+  "reopenChat": "Відновити бесіду",
+  "@reopenChat": {},
+  "noOtherDevicesFound": "Інших пристроїв не знайдено",
+  "@noOtherDevicesFound": {},
+  "noBackupWarning": "Увага! Якщо ви не ввімкнете резервне копіювання бесіди, ви втратите доступ до своїх зашифрованих повідомлень. Наполегливо радимо ввімкнути резервне копіювання бесіди перед виходом.",
+  "@noBackupWarning": {},
+  "fileIsTooBigForServer": "Сервер повідомляє, що файл завеликий для надсилання.",
+  "@fileIsTooBigForServer": {},
+  "signIn": "Увійдіть",
+  "@signIn": {},
+  "countMembers": "{count, plural, =0{немає учасників} =1{1 учасники} other{{count} учасників}}",
+  "@countMembers": {
+    "type": "text",
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "download": "Завантажити",
+  "@download": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "enterGroupName": "Введіть ім'я чату",
+  "@enterGroupName": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "loadingStatus": "Завантаження статусу...",
+  "@loadingStatus": {},
+  "newMessageInTwake": "У вас є 1 зашифроване повідомлення",
+  "@newMessageInTwake": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "noMoreResult": "Більше жодного результату!",
+  "@noMoreResult": {},
+  "previous": "Попередній",
+  "@previous": {},
+  "aWhileAgo": "деякий час тому",
+  "@aWhileAgo": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "cannotEnableKeyBackup": "Не вдається ввімкнути резервне копіювання чату. Перейдіть до налаштувань, щоб спробувати ще раз.",
+  "@cannotEnableKeyBackup": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "cannotUploadKey": "Не вдається зберегти резервну копію ключа.",
+  "@cannotUploadKey": {},
+  "searchForPeopleAndChannels": "Пошук людей і каналів",
+  "@searchForPeopleAndChannels": {},
+  "sendMessage": "Надіслати Повідомлення",
+  "@sendMessage": {},
+  "invite": "Запросити",
+  "@invite": {},
+  "pinChat": "Закріпити",
+  "@pinChat": {},
+  "cannotUnlockBackupKey": "Не вдається розблокувати резервну копію ключа.",
+  "@cannotUnlockBackupKey": {},
+  "onlineStatus": "онлайн",
+  "@onlineStatus": {},
+  "onlineMinAgo": "онлайн {min}хв тому",
+  "@onlineMinAgo": {
+    "placeholders": {
+      "min": {}
+    }
+  },
+  "onlineHourAgo": "онлайн {hour}год тому",
+  "@onlineHourAgo": {
+    "placeholders": {
+      "hour": {}
+    }
+  },
+  "onlineDayAgo": "онлайн {day}день тому",
+  "@onlineDayAgo": {
+    "placeholders": {
+      "day": {}
+    }
+  },
+  "noMessageHereYet": "Тут ще немає повідомлень...",
+  "@noMessageHereYet": {},
+  "sendMessageGuide": "Надішліть повідомлення або натисніть на привітання нижче.",
+  "@sendMessageGuide": {},
+  "youCreatedGroupChat": "Ви створили груповий чат",
+  "@youCreatedGroupChat": {},
+  "chatCanHave": "Чат може мати:",
+  "@chatCanHave": {},
+  "upTo100000Members": "До 100 000 учасників",
+  "@upTo100000Members": {},
+  "persistentChatHistory": "Постійна історія чату",
+  "@persistentChatHistory": {},
+  "addMember": "Додати учасників",
+  "@addMember": {},
+  "profile": "Профіль",
+  "@profile": {
+    "type": "text",
+    "placeholders": {}
+  },
+  "channels": "Канали",
+  "@channels": {},
+  "chatMessage": "Нове повідомлення",
+  "@chatMessage": {},
+  "welcomeToTwake": "Ласкаво просимо до Twake, {user}",
+  "@welcomeToTwake": {
+    "placeholders": {
+      "user": {}
+    }
+  },
+  "startNewChatMessage": "Приємно спілкуватися з друзями та співпрацювати з командами.\nДавайте почнемо чат, створимо груповий чат або приєднаємося до вже існуючого.",
+  "@startNewChatMessage": {},
+  "statusDot": "⬤",
+  "@statusDot": {},
+  "active": "Активовано",
+  "@active": {},
+  "inactive": "Неактивовано",
+  "@inactive": {},
+  "newGroupChat": "Новий груповий чат",
+  "@newGroupChat": {},
+  "twakeUsers": "Користувачі Twake",
+  "@twakeUsers": {},
+  "expand": "Розгорнути",
+  "@expand": {},
+  "shrink": "Зменшити",
+  "@shrink": {},
+  "noResultForKeyword": "Немає результатів для \"{keyword}\"",
+  "@noResultForKeyword": {
+    "placeholders": {
+      "keyword": {}
+    }
+  },
+  "searchResultNotFound1": "• Переконайтеся, що у вашому пошуку немає друкарських помилок.\n",
+  "@searchResultNotFound1": {},
+  "searchResultNotFound2": "• Можливо, цього користувача немає у вашій адресній книзі.\n",
+  "@searchResultNotFound2": {},
+  "searchResultNotFound3": "• Перевірте дозвіл на доступ до контактів, користувач може бути у вашому списку контактів.\n",
+  "@searchResultNotFound3": {},
+  "searchResultNotFound4": "• Якщо причина не вказана вище, ",
+  "@searchResultNotFound4": {},
+  "searchResultNotFound5": "шукати допомоги.",
+  "@searchResultNotFound5": {},
+  "more": "Більше",
+  "@more": {},
+  "whoWouldYouLikeToAdd": "Кого б ви хотіли додати?",
+  "@whoWouldYouLikeToAdd": {},
+  "addAPhoto": "Додати фотографію",
+  "@addAPhoto": {},
+  "maxImageSize": "Максимальний розмір файлу: {max}МБ",
+  "@maxImageSize": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "owner": "Власник",
+  "@owner": {},
+  "participantsCount": "Учасників ({count})",
+  "@participantsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "back": "Назад",
+  "@back": {},
+  "wrongServerName": "Неправильне ім'я сервера",
+  "@wrongServerName": {},
+  "serverNameWrongExplain": "Адресу сервера вам надіслав адміністратор компанії. Перевірте електронний лист із запрошенням.",
+  "@serverNameWrongExplain": {},
+  "contacts": "Контакти",
+  "@contacts": {},
+  "searchForContacts": "Пошук контактів",
+  "@searchForContacts": {},
+  "soonThereHaveContacts": "Скоро будуть контакти",
+  "@soonThereHaveContacts": {},
+  "searchSuggestion": "Наразі шукайте, ввівши ім'я особи або адресу публічного сервера",
+  "@searchSuggestion": {},
+  "loadingContacts": "Завантаження контактів...",
+  "@loadingContacts": {},
+  "recentChat": "ОСТАННІЙ ЧАТ",
+  "@recentChat": {},
+  "selectChat": "Виберіть чат",
+  "@selectChat": {},
+  "forwardTo": "Переслати до...",
+  "@forwardTo": {},
+  "noConnection": "Немає з'єднання",
+  "@noConnection": {},
+  "photoSelectedCounter": "{count, plural, =1{1 фото} other{{count} фотографії}} вибраний",
+  "@photoSelectedCounter": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "addACaption": "Додати підпис...",
+  "@addACaption": {},
+  "noImagesFound": "Зображень не знайдено",
+  "@noImagesFound": {},
+  "captionForImagesIsNotSupportYet": "Підписи до зображень поки що не підтримуються.",
+  "@captionForImagesIsNotSupportYet": {},
+  "tapToAllowAccessToYourGallery": "Натисніть, щоб надати доступ до галереї",
+  "@tapToAllowAccessToYourGallery": {},
+  "tapToAllowAccessToYourCamera": "Ви можете ввімкнути доступ до камери в додатку Налаштування, щоб здійснювати відеодзвінки",
+  "@tapToAllowAccessToYourCamera": {},
+  "twake": "Twake Chat",
+  "@twake": {},
+  "permissionAccess": "Дозвіл на доступ",
+  "@permissionAccess": {},
+  "allow": "Дозволити",
+  "@allow": {},
+  "explainStoragePermission": "Twake потрібен доступ до вашого сховища для попереднього перегляду файлу",
+  "@explainStoragePermission": {},
+  "explainGoToStorageSetting": "Twake потрібен доступ до вашого сховища для попереднього перегляду файлу, перейдіть до налаштувань, щоб надати цей дозвіл",
+  "@explainGoToStorageSetting": {},
+  "gallery": "Галерея",
+  "@gallery": {},
+  "documents": "Документи",
+  "@documents": {},
+  "location": "Розташування",
+  "@location": {},
+  "contact": "Контакт",
+  "@contact": {},
+  "file": "Файл",
+  "@file": {},
+  "recent": "Нещодавні",
+  "@recent": {},
+  "chatsAndContacts": "Чати та контакти",
+  "@chatsAndContacts": {},
+  "externalContactTitle": "Запросити нових користувачів",
+  "@externalContactTitle": {},
+  "externalContactMessage": "Деяких користувачів, яких ви хочете додати, немає у ваших контактах. Запросити їх?",
+  "@externalContactMessage": {},
+  "clear": "Очистити",
+  "@clear": {},
+  "keyboard": "Клавіатура",
+  "@keyboard": {},
+  "changeChatAvatar": "Зміна аватара в чаті",
+  "@changeChatAvatar": {},
+  "roomAvatarMaxFileSize": "Розмір аватара занадто великий",
+  "@roomAvatarMaxFileSize": {},
+  "roomAvatarMaxFileSizeLong": "Розмір аватара має бути меншим за {max}",
+  "@roomAvatarMaxFileSizeLong": {
+    "placeholders": {
+      "max": {}
+    }
+  },
+  "continueProcess": "Продовжити",
+  "@continueProcess": {},
+  "youAreUploadingPhotosDoYouWantToCancelOrContinue": "Помилка завантаження зображення! Ви все ще хочете продовжити створення групового чату?",
+  "@youAreUploadingPhotosDoYouWantToCancelOrContinue": {},
+  "hasCreatedAGroupChat": "створив груповий чат “{groupName}”",
+  "@hasCreatedAGroupChat": {
+    "type": "text",
+    "placeholders": {
+      "groupName": {}
+    }
+  },
+  "today": "Сьогодні",
+  "@today": {},
+  "yesterday": "Вчора",
+  "@yesterday": {},
+  "adminPanel": "Панель адміністратора",
+  "@adminPanel": {},
+  "acceptInvite": "Так, будь ласка, приєднуйтесь",
+  "@acceptInvite": {},
+  "askToInvite": " хоче, щоб ви приєдналися до цього чату. Що ви скажете?",
+  "@askToInvite": {},
+  "select": "Виберіть",
+  "@select": {},
+  "copyMessageText": "Копіювати",
+  "@copyMessageText": {},
+  "pinThisChat": "Закріпити цей чат",
+  "@pinThisChat": {},
+  "unpinThisChat": "Відкріпити цей чат",
+  "@unpinThisChat": {},
+  "add": "Додати",
+  "@add": {},
+  "addMembers": "Додати учасників",
+  "@addMembers": {},
+  "chatInfo": "Інформація про чат",
+  "@chatInfo": {},
+  "mute": "Вимкнути звук",
+  "@mute": {},
+  "membersInfo": "Учасники ({count})",
+  "@membersInfo": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "members": "Учасники",
+  "@members": {},
+  "media": "Медіа",
+  "@media": {},
+  "files": "Файли",
+  "@files": {},
+  "links": "Посиланням",
+  "@links": {},
+  "downloads": "Завантаження",
+  "@downloads": {},
+  "downloadImageSuccess": "Зображення збережено в розділі «Зображення»",
+  "@downloadImageSuccess": {},
+  "downloadImageError": "Помилка збереження зображення",
+  "@downloadImageError": {},
+  "downloadFileInWeb": "Файл збережено в {directory}",
+  "@downloadFileInWeb": {
+    "placeholders": {
+      "directory": {}
+    }
+  },
+  "notInAChatYet": "Ви ще не в чаті",
+  "@notInAChatYet": {},
+  "blankChatTitle": "Виберіть чат або натисніть #EditIcon#, щоб створити його.",
+  "@blankChatTitle": {},
+  "errorPageTitle": "Щось не так",
+  "@errorPageTitle": {},
+  "errorPageDescription": "Цієї сторінки не існує.",
+  "@errorPageDescription": {},
+  "errorPageButton": "Назад до чату",
+  "@errorPageButton": {},
+  "playVideo": "Відтворити",
+  "@playVideo": {},
+  "done": "Готово",
+  "@done": {},
+  "markThisChatAsRead": "Позначити цей чат як прочитаний",
+  "@markThisChatAsRead": {},
+  "markThisChatAsUnRead": "Позначити цей чат як непрочитаний",
+  "@markThisChatAsUnRead": {},
+  "muteThisChat": "Вимкнути звук у цьому чаті",
+  "@muteThisChat": {},
+  "unmuteThisChat": "Увімкнути звук у цьому чаті",
+  "@unmuteThisChat": {},
+  "read": "Читати",
+  "@read": {},
+  "unread": "Непрочитане",
+  "@unread": {},
+  "unmute": "Увімкнути звук",
+  "@unmute": {},
+  "privacyAndSecurity": "Конфіденційність та безпека",
+  "@privacyAndSecurity": {},
+  "notificationAndSounds": "Сповіщення та звуки",
+  "@notificationAndSounds": {},
+  "appLanguage": "Мова програми",
+  "@appLanguage": {},
+  "chatFolders": "Папки чату",
+  "@chatFolders": {},
+  "displayName": "Відображуване ім'я",
+  "@displayName": {},
+  "bio": "Біографія (необов'язково)",
+  "@bio": {},
+  "matrixId": "Ідентифікатор матриці",
+  "@matrixId": {},
+  "email": "Електронна пошта",
+  "@email": {},
+  "company": "Компанія",
+  "@company": {},
+  "basicInfo": "ОСНОВНА ІНФОРМАЦІЯ",
+  "@basicInfo": {},
+  "editProfileDescriptions": "Оновіть свій профіль, додавши нове ім'я, фотографію та короткий вступ.",
+  "@editProfileDescriptions": {},
+  "workIdentitiesInfo": "ІНФОРМАЦІЯ ПРО РОБОЧІ ІДЕНТИФІКАЦІЇ",
+  "@workIdentitiesInfo": {},
+  "editWorkIdentitiesDescriptions": "Відредагуйте налаштування робочої ідентифікації, такі як Matrix ID, електронна пошта або назва компанії.",
+  "@editWorkIdentitiesDescriptions": {},
+  "copiedMatrixIdToClipboard": "Ідентифікатор матриці скопійовано в буфер обміну.",
+  "@copiedMatrixIdToClipboard": {},
+  "changeProfileAvatar": "Змінити аватар профілю",
+  "@changeProfileAvatar": {},
+  "countPinChat": "ЗАКРІПЛЕНІ ЧАТИ ({countPinChat})",
+  "@countPinChat": {},
+  "countAllChat": "ВСІ ЧАТИ ({countAllChat})",
+  "@countAllChat": {},
+  "thisMessageHasBeenEncrypted": "Це повідомлення зашифровано",
+  "@thisMessageHasBeenEncrypted": {},
+  "roomCreationFailed": "Не вдалося створити кімнату",
+  "@roomCreationFailed": {},
+  "errorGettingPdf": "Помилка отримання PDF-файлу",
+  "@errorGettingPdf": {},
+  "errorPreviewingFile": "Помилка попереднього перегляду файлу",
+  "@errorPreviewingFile": {},
+  "paste": "Вставити",
+  "@paste": {},
+  "cut": "Вирізати",
+  "@cut": {},
+  "pasteImageFailed": "Не вдалося вставити зображення",
+  "@pasteImageFailed": {},
+  "copyImageFailed": "Не вдалося скопіювати зображення",
+  "@copyImageFailed": {},
+  "fileFormatNotSupported": "Формат файлу не підтримується",
+  "@fileFormatNotSupported": {},
+  "noResultsFound": "Результатів не знайдено",
+  "@noResultsFound": {},
+  "encryptionMessage": "Ця функція захищає ваші повідомлення від читання іншими користувачами, а також запобігає їх резервному копіюванню на наших серверах. Ви не зможете вимкнути цю функцію пізніше.",
+  "@encryptionMessage": {},
+  "encryptionWarning": "Ви можете втратити свої повідомлення, якщо отримаєте доступ до програми Twake на іншому пристрої.",
+  "@encryptionWarning": {},
+  "selectedUsers": "Вибрані користувачі",
+  "@selectedUsers": {},
+  "clearAllSelected": "Очистити всі вибрані",
+  "@clearAllSelected": {},
+  "newDirectMessage": "Нове пряме повідомлення",
+  "@newDirectMessage": {},
+  "contactInfo": "Контактна інформація",
+  "@contactInfo": {},
+  "countPinnedMessage": "{count, plural, =0{Закріплене повідомлення} other{Закріплене повідомлення #{count}}}",
+  "@countPinnedMessage": {
+    "type": "text",
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "pinnedMessages": "{count, plural, =1{1 Закріплене повідомлення} other{{count} Закріплені повідомлення}}",
+  "@pinnedMessages": {
+    "type": "text",
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "copyImageSuccess": "Зображення скопійовано в буфер обміну",
+  "@copyImageSuccess": {},
+  "youNeedToAcceptTheInvitation": "Вам потрібно прийняти запрошення, щоб розпочати чат",
+  "@youNeedToAcceptTheInvitation": {},
+  "hasInvitedYouToAChat": " запросив вас до чату. Прийняти чи відхилити та видалити розмову?",
+  "@hasInvitedYouToAChat": {},
+  "declineTheInvitation": "Відхилити запрошення?",
+  "@declineTheInvitation": {},
+  "doYouReallyWantToDeclineThisInvitation": "Ви справді хочете відхилити це запрошення та видалити чат? Ви не зможете скасувати цю дію.",
+  "@doYouReallyWantToDeclineThisInvitation": {},
+  "declineAndRemove": "Відхилити та вилучити",
+  "@declineAndRemove": {},
+  "notNow": "Не зараз",
+  "@notNow": {},
+  "contactsWarningBannerTitle": "Щоб ви могли зв’язатися з усіма своїми друзями, надайте Twake доступ до контактів вашого пристрою. Дякуємо за розуміння.",
+  "@contactsWarningBannerTitle": {},
+  "contactsCount": "Контакти ({count})",
+  "@contactsCount": {},
+  "linagoraContactsCount": "Контакти Linagora ({count})",
+  "@linagoraContactsCount": {},
+  "fetchingPhonebookContacts": "Отримання контактів з пристрою...({progress}% завершено)",
+  "@fetchingPhonebookContacts": {},
+  "languageEnglish": "Англійська",
+  "@languageEnglish": {
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "languageVietnamese": "В'єтнамська",
+  "@languageVietnamese": {
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "languageFrench": "Французька",
+  "@languageFrench": {
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "languageRussian": "Російська",
+  "@languageRussian": {
+    "type": "text",
+    "placeholders_order": [],
+    "placeholders": {}
+  },
+  "settingsLanguageDescription": "Встановіть мову, яку ви використовуєте Twake Chat",
+  "@settingsLanguageDescription": {},
+  "sendImages": "{count, plural, =1{Надіслати 1 зображення} other{Надіслати {count} зображень}}",
+  "@sendImages": {},
+  "enterCaption": "Додати підпис...",
+  "@enterCaption": {},
+  "failToSend": "Не вдалося надіслати, спробуйте ще раз",
+  "@failToSend": {},
+  "showLess": "Показати менше",
+  "@showLess": {},
+  "showMore": "Показати більше",
+  "@showMore": {},
+  "unreadMessages": "Непрочитані повідомлення",
+  "@unreadMessages": {},
+  "groupInformation": "Інформація про групу",
+  "@groupInformation": {},
+  "linkInvite": "Запрошення з посиланням",
+  "@linkInvite": {},
+  "noDescription": "Без опису",
+  "@noDescription": {},
+  "description": "Опис",
+  "@description": {},
+  "groupName": "Назва групи",
+  "@groupName": {},
+  "descriptionHelper": "Ви можете надати опис для своєї групи (за бажанням).",
+  "@descriptionHelper": {},
+  "groupNameCannotBeEmpty": "Назва групи не може бути порожньою",
+  "@groupNameCannotBeEmpty": {},
+  "unpinAllMessages": "Відкріпити всі повідомлення",
+  "@unpinAllMessages": {},
+  "pinnedMessagesTooltip": "Закріплені повідомлення",
+  "@pinnedMessagesTooltip": {},
+  "jumpToMessage": "Перейти до повідомлення",
+  "@jumpToMessage": {},
+  "failedToUnpin": "Не вдалося відкріпити повідомлення",
+  "@failedToUnpin": {},
+  "welcomeTo": "Ласкаво просимо до",
+  "@welcomeTo": {},
+  "descriptionWelcomeTo": "месенджер з відкритим кодом, заснований на\nпротоколі Matrix, який дозволяє\nшифрувати ваші дані",
+  "@descriptionWelcomeTo": {},
+  "startMessaging": "Почати обмін повідомленнями",
+  "@startMessaging": {},
+  "createTwakeId": "Створити Twake ID",
+  "@createTwakeId": {},
+  "useYourCompanyServer": "Використовуйте сервер вашої компанії",
+  "@useYourCompanyServer": {},
+  "descriptionTwakeId": "Шифрування месенджера з відкритим кодом\nваші дані за допомогою матричного протоколу",
+  "@descriptionTwakeId": {},
+  "countFilesSendPerDialog": "Максимальна кількість файлів під час надсилання становить {count}.",
+  "@countFilesSendPerDialog": {},
+  "sendFiles": "Надіслати {count} файлів",
+  "@sendFiles": {},
+  "addAnotherAccount": "Додати ще один обліковий запис",
+  "@addAnotherAccount": {},
+  "accountSettings": "Налаштування облікового запису",
+  "@accountSettings": {},
+  "failedToSendFiles": "Не вдалося надіслати файли",
+  "@failedToSendFiles": {},
+  "noResults": "Немає результатів",
+  "@noResults": {},
+  "isSingleAccountOnHomeserver": "Ми ще не підтримуємо кілька облікових записів на одному домашньому сервері",
+  "@isSingleAccountOnHomeserver": {},
+  "messageSelected": "{count, plural, =0{Немає повідомлень} =1{1 Повідомлення} other{{count} Повідомлення}} вибраний",
+  "@messageSelected": {
+    "type": "text",
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "draftChatHookPhrase": "Привіт, {user}! Я хотів би з тобою поспілкуватися.",
+  "@draftChatHookPhrase": {
+    "placeholders": {
+      "user": {
+        "type": "String",
+        "example": "John"
+      }
+    }
+  },
+  "twakeChatUser": "Користувач Twake Chat",
+  "@twakeChatUser": {},
+  "sharedMediaAndLinks": "Спільні медіафайли та посилання",
+  "@sharedMediaAndLinks": {},
+  "errorSendingFiles": "Деякі файли неможливо надіслати через розмір, обмеження формату або неочікувані помилки. Їх буде пропущено.",
+  "@errorSendingFiles": {},
+  "removeFileBeforeSend": "Вилучити файли з помилками перед надсиланням",
+  "@removeFileBeforeSend": {},
+  "unselect": "Скасувати вибір",
+  "@unselect": {},
+  "searchContacts": "Пошук контакти",
+  "@searchContacts": {},
+  "tapToAllowAccessToYourMicrophone": "Ви можете ввімкнути доступ до мікрофона в додатку Налаштування, щоб вмикати голос",
+  "@tapToAllowAccessToYourMicrophone": {},
+  "showInChat": "Показувати в чаті",
+  "@showInChat": {},
+  "phone": "Телефон",
+  "@phone": {},
+  "viewProfile": "Переглянути профіль",
+  "@viewProfile": {},
+  "profileInfo": "Інформація про профіль",
+  "@profileInfo": {},
+  "saveToDownloads": "Зберегти в завантаженнях",
+  "@saveToDownloads": {},
+  "saveToGallery": "Зберегти в галереї",
+  "@saveToGallery": {},
+  "fileSavedToDownloads": "Файл збережено в папці Завантаження",
+  "@fileSavedToDownloads": {},
+  "saveFileToDownloadsError": "Не вдалося зберегти файл у папці Завантаження",
+  "@saveFileToDownloadsError": {},
+  "explainPermissionToDownloadFiles": "Щоб продовжити, надайте додатку {appName} доступ до сховища. Цей дозвіл необхідний для збереження файлу в папці Завантаження.",
+  "@explainPermissionToDownloadFiles": {
+    "placeholders": {
+      "appName": {
+        "type": "String",
+        "placeholders": {
+          "count": {}
+        }
+      }
+    }
+  },
+  "explainPermissionToAccessContacts": "Twake Chat не збирає ваші контакти. Додаток надсилає на наші сервери лише хеші контактів, щоб зрозуміти, хто з ваших друзів вже користується цією послугою. Ваші контакти не синхронізуються з нашим сервером.",
+  "@explainPermissionToAccessContacts": {},
+  "explainPermissionToAccessMedias": "Twake Chat не синхронізує дані між вашим пристроєм і нашими серверами. Ми зберігаємо тільки ті медіафайли, які ви надіслали в чат-кімнату. Усі медіафайли, надіслані в чат, шифруються і зберігаються в безпечному місці. Перейдіть в Налаштування > Дозволи та активуйте дозвіл «Сховище: фотографії та відео». Ви також можете будь-коли заборонити доступ до вашої медіабібліотеки.",
+  "@explainPermissionToAccessMedias": {},
+  "explainPermissionToAccessPhotos": "Twake Chat не синхронізує дані між вашим пристроєм і нашими серверами. Ми зберігаємо тільки ті медіафайли, які ви надіслали до чату. Усі медіафайли, надіслані до чату, шифруються і зберігаються в безпечному місці. Перейдіть до Налаштування > Дозволи та активуйте дозвіл «Сховище: фотографії». Ви також можете будь-коли заборонити доступ до вашої медіабібліотеки.",
+  "@explainPermissionToAccessPhotos": {},
+  "explainPermissionToAccessVideos": "Twake Chat не синхронізує дані між вашим пристроєм і нашими серверами. Ми зберігаємо тільки ті медіафайли, які ви надіслали в чат-кімнату. Усі медіафайли, надіслані в чат, шифруються і зберігаються в безпечному місці. Перейдіть в Налаштування > Дозволи та активуйте дозвіл «Сховище: відео». Ви також можете будь-коли заборонити доступ до вашої медіабібліотеки.",
+  "@explainPermissionToAccessVideos": {},
+  "downloading": "Завантажується",
+  "@downloading": {},
+  "settingUpYourTwake": "Налаштування вашого Twake\nЦе може зайняти деякий час",
+  "@settingUpYourTwake": {},
+  "performingAutomaticalLogin": "Виконання автоматичного входу через SSO",
+  "@performingAutomaticalLogin": {},
+  "backingUpYourMessage": "Підготовка серверного середовища для резервного копіювання ваших повідомлень",
+  "@backingUpYourMessage": {},
+  "recoveringYourEncryptedChats": "Відновлення ваших зашифрованих чатів",
+  "@recoveringYourEncryptedChats": {},
+  "configureDataEncryption": "Налаштування шифрування даних",
+  "@configureDataEncryption": {},
+  "configurationNotFound": "Дані конфігурації не знайдено",
+  "@configurationNotFound": {},
+  "fileSavedToGallery": "Файл збережено в галереї",
+  "@fileSavedToGallery": {},
+  "saveFileToGalleryError": "Не вдалося зберегти файл у Галереї",
+  "@saveFileToGalleryError": {},
+  "explainPermissionToGallery": "Щоб продовжити, надайте {appName} дозвіл на доступ до фотографій. Цей дозвіл необхідний для збереження файлу в галереї.",
+  "@explainPermissionToGallery": {
+    "placeholders": {
+      "appName": {
+        "type": "String",
+        "placeholders": {
+          "count": {}
+        }
+      }
+    }
+  },
+  "tokenNotFound": "Токен для входу не знайдено",
+  "@tokenNotFound": {},
+  "dangerZone": "Небезпечна Зона",
+  "@dangerZone": {},
+  "leaveGroupSubtitle": "Ця група залишиться і після",
+  "@leaveGroupSubtitle": {},
+  "leaveChatFailed": "Не вдалося вийти з чату",
+  "@leaveChatFailed": {},
+  "invalidLoginToken": "Недійсний токен входу",
+  "@invalidLoginToken": {},
+  "copiedPublicKeyToClipboard": "Відкритий ключ скопійовано в буфер обміну.",
+  "@copiedPublicKeyToClipboard": {},
+  "removeFromGroup": "Вилучити з групи",
+  "@removeFromGroup": {},
+  "removeUser": "Вилучити користувача",
+  "@removeUser": {},
+  "removeReason": "Вилучити {user} з групи",
+  "@removeReason": {
+    "type": "text",
+    "placeholders": {
+      "user": {}
+    }
+  },
+  "switchAccounts": "Змінити обліковий запис",
+  "@switchAccounts": {},
+  "selectAccount": "Виберіть обліковий запис",
+  "@selectAccount": {},
+  "privacyPolicy": "Політика конфіденційності",
+  "@privacyPolicy": {},
+  "byContinuingYourAgreeingToOur": "Продовжуючи, ви погоджуєтеся з нашими",
+  "@byContinuingYourAgreeingToOur": {},
+  "youDontHaveAnyContactsYet": "У вас ще немає контактів.",
+  "@youDontHaveAnyContactsYet": {},
+  "loading": "Завантаження...",
+  "@loading": {},
+  "errorDialogTitle": "Ой, щось пішло не так",
+  "@errorDialogTitle": {},
+  "shootingTips": "Натисніть, щоб зробити фото.",
+  "@shootingTips": {},
+  "shootingWithRecordingTips": "Натисніть, щоб зробити фото. Тривале натискання – щоб записати відео.",
+  "@shootingWithRecordingTips": {},
+  "shootingOnlyRecordingTips": "Тривале натискання для запису відео.",
+  "@shootingOnlyRecordingTips": {},
+  "shootingTapRecordingTips": "Натисніть, щоб записати відео.",
+  "@shootingTapRecordingTips": {},
+  "loadFailed": "Не вдалося завантажити",
+  "@loadFailed": {},
+  "saving": "Збереження...",
+  "@saving": {},
+  "sActionManuallyFocusHint": "Ручне фокусування",
+  "@sActionManuallyFocusHint": {},
+  "sActionPreviewHint": "Попередній перегляд",
+  "@sActionPreviewHint": {},
+  "sActionRecordHint": "Запис",
+  "@sActionRecordHint": {},
+  "sActionShootHint": "Зробити фотографію",
+  "@sActionShootHint": {},
+  "sActionShootingButtonTooltip": "Кнопка зйомки",
+  "@sActionShootingButtonTooltip": {},
+  "sActionStopRecordingHint": "Зупинити запис",
+  "@sActionStopRecordingHint": {},
+  "sCameraLensDirectionLabel": "Напрямок об'єктива камери: {value}",
+  "@sCameraLensDirectionLabel": {},
+  "sCameraPreviewLabel": "Попередній перегляд камери: {value}",
+  "@sCameraPreviewLabel": {},
+  "sFlashModeLabel": "Режим спалаху: {mode}",
+  "@sFlashModeLabel": {},
+  "sSwitchCameraLensDirectionLabel": "Переключитися на камеру {value}",
+  "@sSwitchCameraLensDirectionLabel": {},
+  "photo": "Фото",
+  "@photo": {},
+  "video": "Відео",
+  "@video": {},
+  "message": "Повідомлення",
+  "@message": {},
+  "fileTooBig": "Вибраний файл завеликий. Будь ласка, виберіть файл розміром менше за {maxSize} МБ.",
+  "@fileTooBig": {
+    "placeholders": {
+      "maxSize": {
+        "type": "int"
+      }
+    }
+  },
+  "enable_notifications": "Увімкнути сповіщеннями",
+  "@enable_notifications": {},
+  "disable_notifications": "Вимкнути сповіщення",
+  "@disable_notifications": {},
+  "logoutDialogWarning": "Ви втратите доступ до зашифрованих повідомлень. Рекомендуємо ввімкнути резервне копіювання чату перед виходом із системи",
+  "@logoutDialogWarning": {},
+  "copyNumber": "Номер копії",
+  "@copyNumber": {},
+  "callViaCarrier": "Дзвінок через оператора",
+  "@callViaCarrier": {},
+  "scanQrCodeToJoin": "Встановлення мобільного застосунку дозволить вам зв'язуватися з людьми з адресної книги вашого телефону, ваші чати будуть синхронізовані між пристроями",
+  "@scanQrCodeToJoin": {},
+  "thisFieldCannotBeBlank": "Це поле не може бути порожнім",
+  "@thisFieldCannotBeBlank": {},
+  "phoneNumberCopiedToClipboard": "Номер телефону скопійовано в буфер обміну",
+  "@phoneNumberCopiedToClipboard": {},
+  "deleteAccountMessage": "Групові чати, які ви створили, залишатимуться без адміністрування, якщо ви не надали права адміністратора іншому користувачеві. Користувачі все одно матимуть історію повідомлень з вами. Видалення облікового запису не допоможе.",
+  "@deleteAccountMessage": {},
+  "deleteLater": "Видалити пізніше",
+  "@deleteLater": {},
+  "areYouSureYouWantToDeleteAccount": "Ви впевнені, що хочете видалити обліковий запис?",
+  "@areYouSureYouWantToDeleteAccount": {},
+  "textCopiedToClipboard": "Текст скопійовано в буфер обміну",
+  "@textCopiedToClipboard": {},
+  "selectAnEmailOrPhoneYouWantSendTheInvitationTo": "Виберіть електронну адресу або телефон, на який потрібно надіслати запрошення",
+  "@selectAnEmailOrPhoneYouWantSendTheInvitationTo": {},
+  "phoneNumber": "Номер телефону",
+  "@phoneNumber": {},
+  "sendInvitation": "Надіслати запрошення",
+  "@sendInvitation": {},
+  "verifyWithAnotherDevice": "Перевірити за допомогою іншого пристрою",
+  "@verifyWithAnotherDevice": {},
+  "contactLookupFailed": "Пошук контакту не вдався.",
+  "@contactLookupFailed": {},
+  "invitationHasBeenSuccessfullySent": "Запрошення успішно надіслано!",
+  "@invitationHasBeenSuccessfullySent": {},
+  "failedToSendInvitation": "Не вдалося надіслати запрошення.",
+  "@failedToSendInvitation": {},
+  "invalidPhoneNumber": "Недійсний номер телефону",
+  "@invalidPhoneNumber": {},
+  "invalidEmail": "Недійсна електронна адреса",
+  "@invalidEmail": {},
+  "shareInvitationLink": "Поділитися посиланням для запрошення",
+  "@shareInvitationLink": {},
+  "failedToGenerateInvitationLink": "Не вдалося створити посилання для запрошення.",
+  "@failedToGenerateInvitationLink": {},
+  "youAlreadySentAnInvitationToThisContact": "Ви вже надіслали запрошення цьому контакту",
+  "@youAlreadySentAnInvitationToThisContact": {},
+  "selectedEmailWillReceiveAnInvitationLinkAndInstructions": "На вибрану електронну адресу буде надіслано посилання-запрошення та інструкції.",
+  "@selectedEmailWillReceiveAnInvitationLinkAndInstructions": {},
+  "selectedNumberWillGetAnSMSWithAnInvitationLinkAndInstructions": "На обраний номер надійде SMS із посиланням-запрошенням та інструкціями.",
+  "@selectedNumberWillGetAnSMSWithAnInvitationLinkAndInstructions": {},
+  "reaction": "Реакція",
+  "@reaction": {},
+  "noChatPermissionMessage": "У вас немає дозволу надсилати повідомлення в цьому чаті.",
+  "@noChatPermissionMessage": {},
+  "administration": "Адміністрація",
+  "@administration": {},
+  "yourDataIsEncryptedForSecurity": "Ваші дані зашифровані для безпеки",
+  "@yourDataIsEncryptedForSecurity": {},
+  "failedToDeleteMessage": "Не вдалося видалити повідомлення.",
+  "@failedToDeleteMessage": {},
+  "noDeletePermissionMessage": "У вас немає дозволу видаляти це повідомлення.",
+  "@noDeletePermissionMessage": {},
+  "edited": "відредаговано",
+  "@edited": {},
+  "editMessage": "Редагувати повідомлення",
+  "@editMessage": {},
+  "assignRoles": "Призначення ролей",
+  "@assignRoles": {},
+  "permissions": "Дозволи",
+  "@permissions": {},
+  "adminsOfTheGroup": "АДМІНІСТРАТОРИ ГРУПИ ({number})",
+  "@adminsOfTheGroup": {
+    "type": "text",
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "addAdminsOrModerators": "Додати адміністраторів/модераторів",
+  "@addAdminsOrModerators": {},
+  "member": "Учасник",
+  "@member": {},
+  "guest": "Гість",
+  "@guest": {},
+  "exceptions": "Винятки",
+  "@exceptions": {},
+  "readOnly": "Тільки для читання",
+  "@readOnly": {},
+  "readOnlyCount": "ТІЛЬКИ ДЛЯ ЧИТАННЯ ({number})",
+  "@readOnlyCount": {
+    "type": "text",
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "removedUsers": "Вилучено користувачі",
+  "@removedUsers": {},
+  "bannedUsersCount": "ЗАБАНЕНІ КОРИСТУВАЧІ ({number})",
+  "@bannedUsersCount": {
+    "type": "text",
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "downgradeToReadOnly": "Знизити до версії лише для читання",
+  "@downgradeToReadOnly": {},
+  "memberOfTheGroup": "УЧАСНИКИ ГРУПИ ({number})",
+  "@memberOfTheGroup": {
+    "type": "text",
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "selectRole": "Виберіть роль",
+  "@selectRole": {},
+  "canReadMessages": "Може читати повідомлення",
+  "@canReadMessages": {},
+  "canWriteMessagesSendReacts": "Можна писати повідомлення, надсилати реакції...",
+  "@canWriteMessagesSendReacts": {},
+  "canRemoveUsersDeleteMessages": "Можна вилучити користувачів, видаляти повідомлення...",
+  "@canRemoveUsersDeleteMessages": {},
+  "canAccessAllFeaturesAndSettings": "Має доступ до всіх функцій і налаштувань",
+  "@canAccessAllFeaturesAndSettings": {},
+  "invitePeopleToTheRoom": "Запросіть людей до кімнати",
+  "@invitePeopleToTheRoom": {},
+  "sendReactions": "Надіслати реакції",
+  "@sendReactions": {},
+  "deleteMessagesSentByMe": "Видалити повідомлення, надіслані мною",
+  "@deleteMessagesSentByMe": {},
+  "notifyEveryoneUsingRoom": "Повідомити всіх за допомогою @room",
+  "@notifyEveryoneUsingRoom": {},
+  "joinCall": "Приєднатися до дзвінка",
+  "@joinCall": {},
+  "removeMembers": "Вилучити учасників",
+  "@removeMembers": {},
+  "deleteMessagesSentByOthers": "Видалення повідомлень, надісланих іншими користувачами",
+  "@deleteMessagesSentByOthers": {},
+  "pinMessageForEveryone": "Закріпити повідомлення (для всіх)",
+  "@pinMessageForEveryone": {},
+  "startCall": "Розпочати дзвінок",
+  "@startCall": {},
+  "changeGroupName": "Змінити назву групи",
+  "@changeGroupName": {},
+  "changeGroupDescription": "Змінити опис групи",
+  "@changeGroupDescription": {},
+  "changeGroupAvatar": "Змінити аватар групи",
+  "@changeGroupAvatar": {},
+  "changeGroupHistoryVisibility": "Змінити видимість історії групи",
+  "@changeGroupHistoryVisibility": {},
+  "searchGroupMembers": "Пошук учасників групи",
+  "@searchGroupMembers": {},
+  "permissionErrorChangeRole": "Ви не маєте права змінювати ролі. Зверніться по допомогу до свого адміністратора",
+  "@permissionErrorChangeRole": {},
+  "demoteAdminsModerators": "Знизити адміністраторів/модераторів",
+  "@demoteAdminsModerators": {},
+  "deleteMessageConfirmationTitle": "Ви впевнені, що хочете видалити це повідомлення?",
+  "@deleteMessageConfirmationTitle": {},
+  "permissionErrorBanUser": "Ви не маєте права блокувати користувачів. Зверніться по допомогу до свого адміністратора",
+  "@permissionErrorBanUser": {},
+  "removeMember": "Вилучити учасника",
+  "@removeMember": {},
+  "removeMemberSelectionError": "Ви не можете видалити учасника з роллю, рівною або вищою за вашу.",
+  "@removeMemberSelectionError": {},
+  "downgrade": "Знизити версію",
+  "@downgrade": {},
+  "deletedMessage": "Видалене повідомлення",
+  "@deletedMessage": {},
+  "unban": "Розбанити",
+  "@unban": {},
+  "permissionErrorUnbanUser": "Ви не маєте прав розблоковувати користувачів. Зверніться по допомогу до свого адміністратора",
+  "@permissionErrorUnbanUser": {},
+  "transferOwnership": "Передати право власності",
+  "@transferOwnership": {},
+  "confirmTransferOwnership": "Ви впевнені, що хочете передати право власності на цю групу {name}?",
+  "@confirmTransferOwnership": {
+    "type": "text",
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "transferOwnershipDescription": "Цей користувач отримає повний контроль над групою, а ви більше не матимете повних прав керування. Цю дію неможливо скасувати.",
+  "@transferOwnershipDescription": {},
+  "confirmTransfer": "Підтвердити переказ",
+  "@confirmTransfer": {},
+  "unblockUser": "Розблокувати користувача",
+  "@unblockUser": {},
+  "blockUser": "Заблокувати користувача",
+  "@blockUser": {},
+  "permissionErrorUnblockUser": "Ви не маєте прав розблоковувати користувача.",
+  "@permissionErrorUnblockUser": {},
+  "permissionErrorBlockUser": "Ви не маєте права блокувати користувача.",
+  "@permissionErrorBlockUser": {},
+  "userIsNotAValidMxid": "{mxid} не є дійсним Matrix ID",
+  "@userIsNotAValidMxid": {
+    "type": "text",
+    "placeholders": {
+      "mxid": {}
+    }
+  },
+  "userNotFoundInIgnoreList": "{mxid} не знайдено у вашому списку ігнорування",
+  "@userNotFoundInIgnoreList": {
+    "type": "text",
+    "placeholders": {
+      "mxid": {}
+    }
+  },
+  "blockedUsers": "Заблоковані користувачі",
+  "@blockedUsers": {},
+  "unblockUsername": "Розблокувати {name}",
+  "@unblockUsername": {
+    "type": "text",
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "unblock": "Розблокувати",
+  "@unblock": {},
+  "unblockDescriptionDialog": "Ця людина зможе надсилати вам повідомлення та бачити, коли ви онлайн. Вона не отримає сповіщення про те, що ви її розблокували.",
+  "@unblockDescriptionDialog": {},
+  "report": "Звіт",
+  "@report": {},
+  "reportDesc": "У чому проблема з цим повідомленням?",
+  "@reportDesc": {},
+  "sendReport": "Надіслати звіт",
+  "@sendReport": {},
+  "addComment": "Додати коментар",
+  "@addComment": {},
+  "spam": "Спам",
+  "@spam": {},
+  "violence": "Насильство",
+  "@violence": {},
+  "childAbuse": "Жорстоке поводження з дітьми",
+  "@childAbuse": {},
+  "pornography": "Порнографія",
+  "@pornography": {},
+  "copyrightInfringement": "Порушення авторських прав",
+  "@copyrightInfringement": {},
+  "terrorism": "Тероризм",
+  "@terrorism": {},
+  "other": "Інше",
+  "@other": {},
+  "enableRightAndLeftMessageAlignment": "Увімкнути вирівнювання повідомлень праворуч/ліворуч",
+  "@enableRightAndLeftMessageAlignment": {},
+  "holdToRecordAudio": "Утримуйте, щоб записати аудіо.",
+  "@holdToRecordAudio": {},
+  "explainPermissionToAccessMicrophone": "Щоб надсилати голосові повідомлення, надайте Twake Chat доступ до мікрофона.",
+  "@explainPermissionToAccessMicrophone": {},
+  "allowMicrophoneAccess": "Дозволити доступ до мікрофона",
+  "@allowMicrophoneAccess": {},
+  "later": "Пізніше",
+  "@later": {},
+  "couldNotPlayAudioFile": "Не вдалося відтворити аудіофайл",
+  "@couldNotPlayAudioFile": {},
+  "slideToCancel": "Проведіть пальцем, щоб скасувати",
+  "@slideToCancel": {},
+  "recordingInProgress": "Триває запис",
+  "@recordingInProgress": {},
+  "pleaseFinishOrStopTheRecording": "Будь ласка, завершіть або зупиніть запис, перш ніж виконувати інші дії.",
+  "@pleaseFinishOrStopTheRecording": {},
+  "audioMessageFailedToSend": "Не вдалося надіслати аудіоповідомлення.",
+  "@audioMessageFailedToSend": {},
+  "microphonePermissionDeniedOnWeb": "Потрібен доступ до мікрофона. Будь ласка, увімкніть його в налаштуваннях браузера.",
+  "@microphonePermissionDeniedOnWeb": {},
+  "forNowWeCanOnlyCreateAChatWithUpToTenPeople": "Наразі ми можемо створити чат лише з максимум 10 людьми. Будь ласка, вилучіть зайвих користувачів і спробуйте ще раз",
+  "@forNowWeCanOnlyCreateAChatWithUpToTenPeople": {},
+  "gotIt": "Зрозуміло",
+  "@gotIt": {},
+  "weCouldNotCompleteYourRequestTryAgainShortly": "Нам не вдалося виконати ваш запит. Спробуйте ще раз пізніше",
+  "@weCouldNotCompleteYourRequestTryAgainShortly": {},
+  "groupChatCreatedSuccessfullyButWeCouldNotAddSomeParticipants": "Груповий чат успішно створено, але не вдалося додати кількох учасників. Запросіть їх знову через \"Інформацію про груповий чат\"",
+  "@groupChatCreatedSuccessfullyButWeCouldNotAddSomeParticipants": {},
+  "save": "Зберегти",
+  "@save": {},
+  "newContact": "Новий контакт",
+  "@newContact": {},
+  "firstName": "Основні Ім'я",
+  "@firstName": {},
+  "lastName": "Прізвище",
+  "@lastName": {},
+  "createNewContact": "Створити новий контакт",
+  "@createNewContact": {},
+  "addToContacts": "Додати до контактів",
+  "@addToContacts": {},
+  "invalidUsername": "Недійсне ім'я користувача",
+  "@invalidUsername": {},
+  "audioEncoderNotSupportedMessage": "Аудіокодер не підтримується на цьому пристрої. Спробуйте скористатися іншим браузером або пристроєм.",
+  "@audioEncoderNotSupportedMessage": {}
+}
