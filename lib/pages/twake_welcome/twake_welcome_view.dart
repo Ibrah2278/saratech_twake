@@ -16,38 +16,52 @@ class TwakeWelcomeView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return TwakeWelcomeScreen(
+    return Scaffold(
+      backgroundColor: Colors.white, // Fond blanc pur
       appBar: controller.widget.arg?.isAddAnotherAccount == true
           ? AppBar(
               backgroundColor: Colors.transparent,
               leading: TwakeIconButton(
                 icon: Icons.arrow_back_ios,
+                iconColor: AppConfig.primaryColor,
                 onTap: () => context.pop(),
                 tooltip: L10n.of(context)!.back,
               ),
               elevation: 0,
             )
           : null,
-      focusColor: Colors.transparent,
-      hoverColor: Colors.transparent,
-      highlightColor: Colors.transparent,
-      overlayColor: WidgetStateProperty.all(Colors.transparent),
-      signInTitle: AppConfig.isSaasPlatForm ? L10n.of(context)!.signIn : null,
-      createTwakeIdTitle:
-          AppConfig.isSaasPlatForm ? L10n.of(context)!.createTwakeId : null,
-      useCompanyServerTitle: L10n.of(context)!.useYourCompanyServer,
-      description: L10n.of(context)!.descriptionTwakeId,
-      onUseCompanyServerOnTap: controller.goToHomeserverPicker,
-      onSignInOnTap: AppConfig.isSaasPlatForm ? controller.onClickSignIn : null,
-      privacyPolicy: L10n.of(context)!.privacyPolicy,
-      descriptionPrivacyPolicy: L10n.of(context)!.byContinuingYourAgreeingToOur,
-      onPrivacyPolicyOnTap: controller.onClickPrivacyPolicy,
-      onCreateTwakeIdOnTap:
-          AppConfig.isSaasPlatForm ? controller.onClickCreateTwakeId : null,
-      logo: SvgPicture.asset(
-        ImagePaths.logoTwakeWelcome,
-        width: TwakeWelcomeViewStyle.logoWidth,
-        height: TwakeWelcomeViewStyle.logoHeight,
+      body: TwakeWelcomeScreen(
+        focusColor: Colors.transparent,
+        hoverColor: Colors.transparent,
+        highlightColor: Colors.transparent,
+        overlayColor: WidgetStateProperty.all(Colors.transparent),
+        
+        // On affiche le bouton de connexion classique car on est sur un serveur privé
+        signInTitle: "Se connecter à Fakarey", 
+        
+        // Texte de description adapté
+        description: "Votre plateforme de communication sécurisée Fakarey.",
+        
+        createTwakeIdTitle: null, // On cache la création d'ID externe
+        useCompanyServerTitle: "Paramètres du serveur",
+        
+        onUseCompanyServerOnTap: controller.goToHomeserverPicker,
+        onSignInOnTap: controller.onClickSignIn, // Redirigé vers la logique Fakarey
+        
+        privacyPolicy: "Mentions légales",
+        descriptionPrivacyPolicy: "En continuant, vous acceptez les conditions de Fakarey.",
+        onPrivacyPolicyOnTap: controller.onClickPrivacyPolicy,
+        
+        onCreateTwakeIdOnTap: null,
+        
+        // Le logo Fakarey (Assure-toi d'avoir remplacé l'image dans assets)
+        logo: SvgPicture.asset(
+          ImagePaths.logoTwakeWelcome,
+          width: TwakeWelcomeViewStyle.logoWidth,
+          height: TwakeWelcomeViewStyle.logoHeight,
+          // ignore: deprecated_member_use
+          color: AppConfig.primaryColor, // Force le logo en bleu si c'est un SVG
+        ),
       ),
     );
   }

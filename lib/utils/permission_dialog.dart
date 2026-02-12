@@ -1,3 +1,4 @@
+import 'package:fluffychat/config/app_config.dart'; // Ajout de l'import config
 import 'package:fluffychat/utils/platform_infos.dart';
 import 'package:flutter/material.dart';
 import 'package:permission_handler/permission_handler.dart';
@@ -8,17 +9,11 @@ typedef OnRefuseTap = void Function()?;
 
 class PermissionDialog extends StatefulWidget {
   final Permission permission;
-
   final Widget explainTextRequestPermission;
-
   final Widget? titleTextRequestPermission;
-
   final Widget? customButtonRow;
-
   final Widget? icon;
-
   final OnAcceptButton onAcceptButton;
-
   final OnRefuseTap onRefuseTap;
 
   const PermissionDialog({
@@ -67,20 +62,14 @@ class _PermissionDialogState extends State<PermissionDialog>
               mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 if (widget.icon != null) ...[
-                  const SizedBox(
-                    height: 24.0,
-                  ),
+                  const SizedBox(height: 24.0),
                   widget.icon!,
                 ],
                 if (widget.titleTextRequestPermission != null) ...[
-                  const SizedBox(
-                    height: 16.0,
-                  ),
+                  const SizedBox(height: 16.0),
                   widget.titleTextRequestPermission!,
                 ],
-                const SizedBox(
-                  height: 16.0,
-                ),
+                const SizedBox(height: 16.0),
                 widget.explainTextRequestPermission,
                 const SizedBox(height: 24.0),
                 widget.customButtonRow ??
@@ -154,7 +143,8 @@ class PermissionTextButton extends StatelessWidget {
             text,
             style: textStyle ??
                 Theme.of(context).textTheme.labelLarge?.copyWith(
-                      color: Theme.of(context).colorScheme.primary,
+                      color: AppConfig.primaryColor, // Utilisation du bleu Fakarey
+                      fontWeight: FontWeight.bold,
                     ),
           ),
         ),

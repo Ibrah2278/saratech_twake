@@ -3,9 +3,9 @@ import 'package:fluffychat/domain/model/app_grid/linagora_app.dart';
 extension LinagoraAppExtension on LinagoraApp {
   String getDisplayAppName() {
     switch (appName) {
-      case 'Twake Mail':
+      case 'Saratech Mail':
         return 'Mail';
-      case 'Twake Drive':
+      case 'SaraTech Drive':
         return 'Drive';
       default:
         return appName;

@@ -20,14 +20,17 @@ abstract class AppConfig {
 
   static bool get hasReachedMaxRetries => retryCompleterCount == 3;
 
-  static String _applicationName = 'Twake Chat';
+  // --- NOM DE L'APPLICATION ---
+  static String _applicationName = 'Fakarey'; 
 
   static String get applicationName => _applicationName;
-  static String? _applicationWelcomeMessage;
+  static String? _applicationWelcomeMessage = 'Bienvenue sur votre espace sécurisé';
 
   static String? get applicationWelcomeMessage => _applicationWelcomeMessage;
   static const bool useTwakeLogin = false;
-  static String _defaultHomeserver = 'http://192.168.13.202';
+  
+  // --- CONFIGURATION SERVEUR ---
+  static String _defaultHomeserver = 'http://174.138.180.10';
 
   static String get defaultHomeserver => _defaultHomeserver;
   static double bubbleSizeFactor = 1;
@@ -39,51 +42,51 @@ abstract class AppConfig {
 
   static const double defaultMaxHeightReactionsView = 400;
 
-  static String sampleValue = 'sampleValue';
+  static String sampleValue = 'http://174.138.180.10';
 
-  ///`REGISTRATION_URL`: Registration URL for public platform, sample is `https://example.com`
   static String registrationUrl = sampleValue;
 
-  ///`TWAKE_WORKPLACE_HOMESERVER`: Twake workplace homeserver, sample is `https://example.com`
   static String twakeWorkplaceHomeserver = sampleValue;
 
-  ///`HOME_SERVER`: Homeserver, sample is `https://example.com`
   static String homeserver = sampleValue;
 
-  static String appParameter = 'chat';
+  static String appParameter = 'pro_chat';
 
   static String? platform;
 
-  static String _appPolicy = 'https://twake.app/policy';
+  // --- URLS GÉNÉRIQUES (Nettoyées de Twake) ---
+  static String _appPolicy = 'http://174.138.180.10/policy';
 
-  static String appTermsOfUse = 'https://twake.app/terms';
+  static String appTermsOfUse = 'http://174.138.180.10/terms';
 
-  static String qrCodeDownloadUrl = 'https://sign-up.twake.app/download/chat';
+  static String qrCodeDownloadUrl = 'http://174.138.180.10/download';
 
-  static String twakeChatAppleStore =
-      'https://apps.apple.com/us/app/twake-chat/id6473384641';
+  static String twakeChatAppleStore = '';
 
-  static String twakeChatGooglePlay =
-      'https://play.google.com/store/apps/details?id=app.twake.android.chat';
+  static String twakeChatGooglePlay = '';
 
   static double toolbarHeight(BuildContext context) =>
       responsive.isMobile(context) ? 48 : 56;
+      
+  // --- THÈME COULEURS (BLEU ET BLANC) ---
   static const Color chatColor = primaryColor;
   static Color colorSchemeSeed = primaryColor;
   static const double messageFontSize = 17.0;
   static const bool allowOtherHomeservers = true;
   static const bool enableRegistration = true;
-  static const Color primaryColor = Color.fromARGB(255, 135, 103, 172);
-  static const Color primaryColorLight = Color(0xFFCCBDEA);
-  static const Color secondaryColor = Color(0xFF41a2bc);
+  
+  // Code couleur Bleu Entreprise
+  static const Color primaryColor = Color(0xFF0052CC); 
+  static const Color primaryColorLight = Color(0xFFE6F0FF);
+  static const Color secondaryColor = Colors.white;
 
   static const List<String> emojisDefault = [
-    '💜',
+    '🤝',
     '👍',
-    '👎',
+    '✅',
     '😂',
     '😮',
-    '🥲',
+    '😊',
   ];
 
   static String get privacyUrl => _appPolicy;
@@ -91,13 +94,13 @@ abstract class AppConfig {
       'https://gitlab.com/famedly/fluffychat/-/wikis/Push-Notifications-without-Google-Services';
   static const String encryptionTutorial =
       'https://gitlab.com/famedly/fluffychat/-/wikis/How-to-use-end-to-end-encryption-in-FluffyChat';
-  static const String appOpenUrlScheme = 'twake.chat';
-  static String _webBaseUrl = 'https://fluffychat.im/web';
+      
+  static const String appOpenUrlScheme = 'pro.chat';
+  static String _webBaseUrl = 'http://174.138.180.10/web';
 
   static String get webBaseUrl => _webBaseUrl;
-  static const String sourceCodeUrl =
-      'https://github.com/linagora/twake-on-matrix';
-  static String supportUrl = 'https://twake.app/support';
+  static const String sourceCodeUrl = '';
+  static String supportUrl = 'http://174.138.180.10/support';
   static String cozyExternalBridgeVersion = '0.16.1';
   static bool renderHtml = true;
   static bool hideRedactedEvents = false;
@@ -106,27 +109,26 @@ abstract class AppConfig {
   static bool showDirectChatsInSpaces = true;
   static bool separateChatTypes = false;
   static bool autoplayImages = true;
-  static bool experimentalVoip = false;
-  static bool appGridDashboardAvailable = true;
+  
+  // --- ACTIVATION DES APPELS ---
+  static bool experimentalVoip = true; 
+  
+  static bool appGridDashboardAvailable = false;
   static bool enableRightAndLeftMessageAlignmentOnWeb = false;
   static const bool hideTypingUsernames = false;
   static const bool hideAllStateEvents = false;
   static const String inviteLinkPrefix = 'https://matrix.to/#/';
-  static const String deepLinkPrefix = 'im.fluffychat://chat/';
+  static const String deepLinkPrefix = 'prochat://chat/';
   static const String httpAppLinkUniversalLinkPrefix =
       'http://${AppConstants.appLinkUniversalLinkDomain}/';
   static const String httpsAppLinkUniversalLinkPrefix =
       'https://${AppConstants.appLinkUniversalLinkDomain}/';
   static const String schemePrefix = 'matrix:';
-  static const String pushNotificationsChannelId = 'twake_push';
-  static const String pushNotificationsChannelName = 'Twake Chat push channel';
+  static const String pushNotificationsChannelId = 'pro_push';
+  static const String pushNotificationsChannelName = 'Pro Chat Notifications';
   static const String pushNotificationsChannelDescription =
-      'Push notifications for Twake Chat';
-  static String pushNotificationsAppId = Platform.isIOS
-      ? kReleaseMode
-          ? "app.twake.ios.chat"
-          : "app.twake.ios.chat.sandbox"
-      : "app.twake.android.chat";
+      'Notifications de messagerie professionnelle';
+  static String pushNotificationsAppId = "com.entreprise.chat";
 
   static const String _pushNotificationsGatewayUrlEnv = String.fromEnvironment(
     'PUSH_NOTIFICATIONS_GATEWAY_URL',
@@ -148,8 +150,8 @@ abstract class AppConfig {
   static const int thumbnailQuality = 70;
   static const int blurHashSize = 32;
   static const int imageQuality = 50;
-  static const String iOSKeychainSharingId = 'KUT463DS29.app.twake.ios.chat';
-  static const String iOSKeychainSharingAccount = 'app.twake.ios.chat.sessions';
+  static const String iOSKeychainSharingId = 'KUT463DS29.pro.ios.chat';
+  static const String iOSKeychainSharingAccount = 'pro.ios.chat.sessions';
   static const int maxFilesSendPerDialog = 6;
   static const bool supportMultipleAccountsInTheSameHomeserver = false;
   static const imageCompressFormmat = CompressFormat.jpeg;
@@ -175,48 +177,29 @@ abstract class AppConfig {
 
   static const String _platformEnv = String.fromEnvironment(
     'PLATFORM',
-    defaultValue: ConfigurationSaas.platform,
+    defaultValue: 'local',
   );
 
   static const String _twakeWorkplaceHomeserverEnv = String.fromEnvironment(
     'TWAKE_WORKPLACE_HOMESERVER',
-    defaultValue: ConfigurationSaas.twakeWorkplaceHomeserver,
+    defaultValue: 'http://174.138.180.10',
   );
 
   static const String _registrationUrlEnv = String.fromEnvironment(
     'REGISTRATION_URL',
-    defaultValue: ConfigurationSaas.registrationUrl,
+    defaultValue: 'http://174.138.180.10',
   );
 
   static const String _homeserverEnv = String.fromEnvironment(
     'HOME_SERVER',
-    defaultValue: ConfigurationSaas.homeserver,
+    defaultValue: 'http://174.138.180.10',
   );
 
     static void loadEnvironment() {
       twakeWorkplaceHomeserver = _twakeWorkplaceHomeserverEnv;
-
-      Logs().i(
-        '[Public Platform] AppConfig():: TWAKE_WORKPLACE_HOMESERVER $_twakeWorkplaceHomeserverEnv',
-      );
-
       registrationUrl = _registrationUrlEnv;
-
-      Logs().i(
-        '[Public Platform] AppConfig():: REGISTRATION_URL $_registrationUrlEnv',
-      );
-
       platform = _platformEnv;
-
-      Logs().i(
-        '[Public Platform] AppConfig():: Platform $_platformEnv',
-      );
-
       homeserver = _homeserverEnv;
-
-      Logs().i(
-        '[Public Platform] AppConfig():: HOME_SERVER $_homeserverEnv',
-      );
     }
 
   static bool get isSaasPlatForm => _platformEnv == 'saas';
@@ -247,7 +230,7 @@ abstract class AppConfig {
         colorSchemeSeed = Color(json['chat_color']);
       } catch (e) {
         Logs().w(
-          'Invalid color in config.json! Please make sure to define the color in this format: "0xffdd0000"',
+          'Invalid color in config.json!',
           e,
         );
       }
@@ -260,51 +243,6 @@ abstract class AppConfig {
     }
     if (json['default_homeserver'] is String) {
       _defaultHomeserver = json['default_homeserver'];
-    }
-    if (json['privacy_url'] is String) {
-      _webBaseUrl = json['privacy_url'];
-    }
-    if (json['web_base_url'] is String) {
-      _appPolicy = json['web_base_url'];
-    }
-    if (json['render_html'] is bool) {
-      renderHtml = json['render_html'];
-    }
-    if (json['hide_redacted_events'] is bool) {
-      hideRedactedEvents = json['hide_redacted_events'];
-    }
-    if (json['hide_unknown_events'] is bool) {
-      hideUnknownEvents = json['hide_unknown_events'];
-    }
-    if (json['issue_id'] is String?) {
-      issueId = json['issue_id'];
-    }
-    if (json['app_grid_dashboard_available'] is bool) {
-      appGridDashboardAvailable = json['app_grid_dashboard_available'];
-    }
-    if (json['platform'] is String?) {
-      platform = json['platform'];
-    }
-    if (json['default_max_upload_avatar_size_in_bytes'] is int) {
-      defaultMaxUploadAvtarSizeInBytes =
-          json['default_max_upload_avatar_size_in_bytes'];
-    }
-    if (json['dev_mode'] is bool) {
-      devMode = json['dev_mode'];
-    }
-    if (json['qr_code_download_url'] is String) {
-      qrCodeDownloadUrl = json['qr_code_download_url'];
-    }
-    if (json['enable_logs'] is bool) {
-      DebugUtils.enableLogs = json['enable_logs'];
-      Logs().level = DebugUtils().isDebugMode ? Level.verbose : Level.warning;
-    }
-    if (json['support_url'] is String) {
-      supportUrl = json['support_url'];
-    }
-    if (json['cozy_external_bridge_version'] is String &&
-        json['cozy_external_bridge_version'].isNotEmpty) {
-      cozyExternalBridgeVersion = json['cozy_external_bridge_version'];
     }
   }
 }

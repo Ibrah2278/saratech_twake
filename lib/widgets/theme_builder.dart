@@ -32,7 +32,6 @@ class ThemeController extends State<ThemeBuilder> {
   Color? _primaryColor;
 
   ThemeMode get themeMode => _themeMode ?? ThemeMode.system;
-
   Color? get primaryColor => _primaryColor;
 
   static ThemeController of(BuildContext context) =>
@@ -58,7 +57,12 @@ class ThemeController extends State<ThemeBuilder> {
   Future<void> setThemeMode(ThemeMode newThemeMode) async {
     final preferences =
         _sharedPreferences ??= await SharedPreferences.getInstance();
-    await preferences.setString(widget.themeModeSettingsKey, newThemeMode.name);
+
+    await preferences.setString(
+      widget.themeModeSettingsKey,
+      newThemeMode.name,
+    );
+
     setState(() {
       _themeMode = newThemeMode;
     });
@@ -67,6 +71,7 @@ class ThemeController extends State<ThemeBuilder> {
   Future<void> setPrimaryColor(Color? newPrimaryColor) async {
     final preferences =
         _sharedPreferences ??= await SharedPreferences.getInstance();
+
     if (newPrimaryColor == null) {
       await preferences.remove(widget.primaryColorSettingsKey);
     } else {
@@ -75,6 +80,7 @@ class ThemeController extends State<ThemeBuilder> {
         newPrimaryColor.value,
       );
     }
+
     setState(() {
       _primaryColor = newPrimaryColor;
     });
@@ -91,11 +97,29 @@ class ThemeController extends State<ThemeBuilder> {
     return Provider(
       create: (_) => this,
       child: DynamicColorBuilder(
-        builder: (light, _) => widget.builder(
-          context,
-          themeMode,
-          primaryColor ?? light?.primary,
-        ),
+        builder: (lightDynamic, darkDynamic) {
+          // 🎨 Palette Bleu & Blanc
+          final Color baseBlue = primaryColor ?? Colors.blue;
+          final ColorScheme lightScheme = ColorScheme.fromSeed(
+            seedColor: baseBlue,
+            brightness: Brightness.light,
+            primary: baseBlue,
+            background: Colors.white,
+            surface: Colors.white,
+          );
+
+          final ColorScheme darkScheme = ColorScheme.fromSeed(
+            seedColor: baseBlue,
+            brightness: Brightness.dark,
+            primary: baseBlue,
+          );
+
+          return widget.builder(
+            context,
+            themeMode,
+            baseBlue,
+          );
+        },
       ),
     );
   }

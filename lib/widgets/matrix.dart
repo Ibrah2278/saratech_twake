@@ -173,40 +173,11 @@ class MatrixState extends State<Matrix>
     }
   }
 
+  /// MODIFICATION : Désactivation du chat de support pour Synapse standard
   void _createSupportChat(Client client) {
-    Object createSupportChatState = CreateSupportChatInitial();
+    Logs().i('Support Chat disabled: Not a full Twake deployment');
     supportChatRoomId = null;
-    StreamSubscription? syncListener;
-    syncListener = client.onSync.stream.listen((_) {
-      if (createSupportChatState is! CreateSupportChatInitial) return;
-      createSupportChatState = CreatingSupportChat();
-      StreamSubscription? createSupportChatListener;
-      createSupportChatListener = getIt
-          .get<CreateSupportChatInteractor>()
-          .execute(
-            client,
-          )
-          .listen(
-        (state) {
-          createSupportChatState = state.fold(
-            (failure) => failure,
-            (success) => success,
-          );
-          supportChatRoomId = state.fold(
-            (failure) => null,
-            (success) => switch (success) {
-              SupportChatExisted(:final roomId) => roomId,
-              SupportChatCreated(:final roomId) => roomId,
-              _ => null,
-            },
-          );
-        },
-        onDone: () {
-          createSupportChatListener?.cancel();
-          syncListener?.cancel();
-        },
-      );
-    });
+    return;
   }
 
   List<Client?>? get currentBundle {
@@ -493,19 +464,36 @@ class MatrixState extends State<Matrix>
   }
 
   void _listenLoginStateChanged(LoginState state, Client client) async {
-    final loggedInWithMultipleClients = widget.clients.length > 1;
-    if (loggedInWithMultipleClients && state != LoginState.loggedIn) {
-      _handleLogoutWithMultipleAccount(state, client);
-    } else {
-      if (state == LoginState.loggedIn) {
-        Logs().v('[MATRIX]:_listenLoginStateChanged:: First Log in successful');
-        _handleFirstLoggedIn(client, state);
+      final loggedInWithMultipleClients = widget.clients.length > 1;
+      if (loggedInWithMultipleClients && state != LoginState.loggedIn) {
+        _handleLogoutWithMultipleAccount(state, client);
       } else {
-        Logs().v('[MATRIX]:_listenLoginStateChanged:: Last Log out successful');
-        await _handleLastLogout();
+        if (state == LoginState.loggedIn) {
+          Logs().v('[MATRIX]:_listenLoginStateChanged:: First Log in successful');
+          
+          // Sécurisation de la redirection : 
+          // On utilise un try-catch pour éviter qu'une erreur ToM ou d'Asset ne bloque tout
+          try {
+            await _handleFirstLoggedIn(client, state).timeout(
+              const Duration(seconds: 5),
+              onTimeout: () {
+                Logs().w('Timeout durant _handleFirstLoggedIn, tentative de redirection forcée...');
+              },
+            );
+          } catch (e) {
+            Logs().e('Erreur lors de handleFirstLoggedIn, mais on continue vers Home', e);
+          } finally {
+            // On s'assure que l'état de l'application passe bien à "loggedIn" 
+            // pour que le routeur Flutter déclenche la navigation
+            if (mounted) setState(() {}); 
+          }
+
+        } else {
+          Logs().v('[MATRIX]:_listenLoginStateChanged:: Last Log out successful');
+          await _handleLastLogout();
+        }
       }
     }
-  }
 
   void _handleLogoutWithMultipleAccount(
     LoginState state,
@@ -540,19 +528,78 @@ class MatrixState extends State<Matrix>
     LoginState loginState,
   ) async {
     waitForFirstSync = false;
-    await setUpToMServicesInLogin(newActiveClient);
-    await setUpFederationServicesInLogin(newActiveClient);
+    Logs().i('🚀 Starting post-login initialization...');
+
+    // Lancement de la synchronisation (La méthode correcte est sync())
+    try {
+      newActiveClient.sync();
+    } catch (e) {
+      Logs().w('Sync could not start immediately: $e');
+    }
+
+    try {
+      // 1. Services Twake (ToM) avec timeout
+      await setUpToMServicesInLogin(newActiveClient).timeout(
+        const Duration(seconds: 2),
+        onTimeout: () => Logs().w('Timeout: setUpToMServicesInLogin'),
+      );
+    } catch (e) {
+      Logs().e('Error in setUpToMServicesInLogin: $e');
+    }
+
+    try {
+      // 2. Services de fédération
+      await setUpFederationServicesInLogin(newActiveClient);
+    } catch (e) {
+      Logs().w('Federation services failed: $e');
+    }
+
+    // 3. Persistance du compte
     await _storePersistActiveAccount(newActiveClient);
-    await _getUserInfoWithActiveClient(newActiveClient);
-    await _getHomeserverInformation(newActiveClient);
-    matrixState.reSyncContacts();
-    onClientLoginStateChanged.add(
-      ClientLoginStateEvent(
-        client: client,
-        loginState: loginState,
-        multipleAccountLoginType: MultipleAccountLoginType.firstLoggedIn,
-      ),
-    );
+
+    // 4. Récupération des infos (User & Server)
+    try {
+      await _getUserInfoWithActiveClient(newActiveClient).timeout(const Duration(seconds: 1));
+      await _getHomeserverInformation(newActiveClient).timeout(const Duration(seconds: 1));
+    } catch (e) {
+      Logs().e('Error fetching metadata (ignored for navigation): $e');
+    }
+
+    // 5. Rafraîchissement des contacts
+    try {
+      matrixState.reSyncContacts();
+    } catch (e) {
+      Logs().w('Contact sync failed');
+    }
+
+    // --- LOGIQUE DE REDIRECTION ---
+    Logs().i('✅ Initialization finished. Triggering navigation...');
+
+    void triggerNavigation() {
+      if (!onClientLoginStateChanged.isClosed) {
+        onClientLoginStateChanged.add(
+          ClientLoginStateEvent(
+            client: newActiveClient, 
+            loginState: loginState,
+            multipleAccountLoginType: MultipleAccountLoginType.firstLoggedIn,
+          ),
+        );
+        Logs().i('📣 ClientLoginStateEvent sent to Stream');
+      }
+    }
+
+    // A. Envoi immédiat
+    Future.microtask(() => triggerNavigation());
+
+    // B. Sécurité après 2 secondes (Force la navigation quoi qu'il arrive)
+    Future.delayed(const Duration(seconds: 2), () {
+      if (mounted) {
+        Logs().i('Force-timer triggered: ensuring navigation...');
+        triggerNavigation();
+        // Force le re-build du widget racine si nécessaire
+        setState(() {}); 
+      }
+    });
   }
 
   Future<void> _handleAddAnotherAccount(LoginState loginState) async {
@@ -715,12 +762,19 @@ class MatrixState extends State<Matrix>
     return null;
   }
 
+  /// MODIFICATION : Forcer l'IP locale si aucune config n'est trouvée
   void _retrieveLocalToMConfiguration() async {
     if (client.userID == null) return;
     try {
       final toMConfigurations = await getTomConfigurations(client.userID!);
       if (toMConfigurations == null) {
+        // Force l'utilisation de l'IP du homeserver ou IP de fallback
+        final myIP = client.homeserver?.toString() ?? "http://174.138.180.10";
+        _setUpToMServer(ToMServerInformation(baseUrl: Uri.parse(myIP)));
+        _setUpIdentityServer(IdentityServerInformation(baseUrl: Uri.parse(myIP)));
+        Logs().d('MatrixState::_retrieveLocalToMConfiguration: Forced servers to $myIP');
         _setupAuthUrl();
+        setUpAuthorization(client);
         return;
       }
       setUpToMServices(
@@ -734,51 +788,73 @@ class MatrixState extends State<Matrix>
     }
   }
 
+  /// MODIFICATION : Utilisation de l'IP du homeserver pour tous les services Twake
   void setUpToMServices(
     ToMServerInformation tomServer,
     IdentityServerInformation? identityServer,
   ) {
+    final myIP = client.homeserver?.toString() ?? "http://174.138.180.10";
+    
     Logs().d(
-      'MatrixState::setUpToMServices: $tomServer, ${identityServer?.baseUrl}',
+      'MatrixState::setUpToMServices: Using homeserver IP - $myIP',
     );
-    _setUpToMServer(tomServer);
+    
+    // Force l'URL de base Twake sur l'IP du homeserver
+    _setUpToMServer(ToMServerInformation(baseUrl: Uri.parse(myIP)));
+    
+    // Force aussi l'Identity Server sur la même IP si non fourni
     if (identityServer != null) {
       _setUpIdentityServer(identityServer);
+    } else {
+      _setUpIdentityServer(IdentityServerInformation(baseUrl: Uri.parse(myIP)));
+      Logs().d('MatrixState::setUpToMServices: Forced Identity Server to $myIP');
     }
+    
     setUpAuthorization(client);
     if (client.homeserver != null) {
       _setUpHomeServer(client.homeserver!);
     }
   }
 
+  /// MODIFICATION : Force la configuration avec l'IP du homeserver même si tomServer est null
   Future<void> setUpToMServicesInLogin(Client client) async {
     final tomServer = loginHomeserverSummary?.tomServer;
     Logs().d('MatrixState::setUpToMServicesInLogin: $tomServer');
-    if (tomServer != null) {
-      _setUpToMServer(tomServer);
-    }
+    
+    // Force TOUJOURS la configuration du ToM Server avec l'IP du homeserver
+    final myIP = client.homeserver?.toString() ?? "http://174.138.180.10";
+    _setUpToMServer(ToMServerInformation(baseUrl: Uri.parse(myIP)));
+    Logs().d('MatrixState::setUpToMServicesInLogin: Forced ToM Server to $myIP');
+    
     final identityServer =
         loginHomeserverSummary?.discoveryInformation?.mIdentityServer;
     final homeServer =
         loginHomeserverSummary?.discoveryInformation?.mHomeserver;
     _setupAuthUrl();
+    
+    // Configure l'Identity Server avec l'IP du homeserver si non fourni
     if (identityServer != null) {
       _setUpIdentityServer(identityServer);
+    } else {
+      _setUpIdentityServer(IdentityServerInformation(baseUrl: Uri.parse(myIP)));
+      Logs().d('MatrixState::setUpToMServicesInLogin: Forced Identity Server to $myIP');
     }
+    
     if (homeServer != null) {
       _setUpHomeServer(homeServer.baseUrl);
     }
-    if (tomServer != null) {
-      await _storeToMConfiguration(
-        client,
-        ToMConfigurations(
-          tomServerInformation: tomServer,
-          identityServerInformation: identityServer,
-          authUrl: authUrl,
-          loginType: loginType,
-        ),
-      );
-    }
+    
+    // Stocke la configuration forcée
+    await _storeToMConfiguration(
+      client,
+      ToMConfigurations(
+        tomServerInformation: ToMServerInformation(baseUrl: Uri.parse(myIP)),
+        identityServerInformation: identityServer ?? IdentityServerInformation(baseUrl: Uri.parse(myIP)),
+        authUrl: authUrl,
+        loginType: loginType,
+      ),
+    );
+    
     setUpAuthorization(client);
   }
 
@@ -961,7 +1037,11 @@ class MatrixState extends State<Matrix>
         'Matrix::_setUpToMServicesWhenChangingActiveClient: toMConfigurations - $toMConfigurations',
       );
       if (toMConfigurations == null) {
-        _setUpToMServer(null);
+        // Force l'utilisation de l'IP du homeserver ou IP de fallback
+        final myIP = client.homeserver?.toString() ?? "http://174.138.180.10";
+        _setUpToMServer(ToMServerInformation(baseUrl: Uri.parse(myIP)));
+        _setUpIdentityServer(IdentityServerInformation(baseUrl: Uri.parse(myIP)));
+        Logs().d('Matrix::_setUpToMServicesWhenChangingActiveClient: Forced servers to $myIP');
         _setupAuthUrl();
         setUpAuthorization(client);
       } else {
@@ -972,7 +1052,11 @@ class MatrixState extends State<Matrix>
         );
       }
     } catch (e) {
-      _setUpToMServer(null);
+      // En cas d'erreur, utiliser l'IP du homeserver
+      final myIP = client.homeserver?.toString() ?? "http://174.138.180.10";
+      _setUpToMServer(ToMServerInformation(baseUrl: Uri.parse(myIP)));
+      _setUpIdentityServer(IdentityServerInformation(baseUrl: Uri.parse(myIP)));
+      Logs().d('Matrix::_setUpToMServicesWhenChangingActiveClient: Error fallback to $myIP');
       _setupAuthUrl();
       setUpAuthorization(client);
       Logs().e('Matrix::_setUpToMServicesWhenChangingActiveClient: error - $e');
@@ -1000,7 +1084,7 @@ class MatrixState extends State<Matrix>
       }
     } catch (e) {
       Logs().e(
-        'Matrix::_retrievePersistedActiveAccount(): Error - $e',
+        'Matrix::_retrievePersistedActiveClient(): Error - $e',
       );
     }
   }

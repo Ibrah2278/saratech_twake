@@ -1,8 +1,7 @@
+import 'package:fluffychat/config/app_config.dart';
 import 'package:fluffychat/widgets/context_menu_builder_ios_paste_without_permission.dart';
 import 'package:flutter/material.dart';
-
 import 'package:fluffychat/generated/l10n/app_localizations.dart';
-
 import 'package:fluffychat/widgets/layouts/login_scaffold.dart';
 import 'package:fluffychat/widgets/matrix.dart';
 import 'login.dart';
@@ -14,138 +13,124 @@ class LoginView extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+
     return LoginScaffold(
       appBar: AppBar(
         leading: controller.loading ? null : const BackButton(),
-        automaticallyImplyLeading: !controller.loading,
         centerTitle: true,
-        title: Text(
-          L10n.of(context)!.logInTo(
-            Matrix.of(context)
-                .getLoginClient()
-                .homeserver
-                .toString()
-                .replaceFirst('https://', ''),
-          ),
-        ),
+        title: const Text("Connexion Fakarey"),
       ),
-      body: Builder(
-        builder: (context) {
-          return AutofillGroup(
-            child: ListView(
-              children: <Widget>[
-                Padding(
-                  padding: const EdgeInsets.all(12.0),
-                  child: TextField(
-                    readOnly: controller.loading,
-                    autocorrect: false,
-                    autofocus: true,
-                    onChanged: controller.checkWellKnownWithCoolDown,
-                    contextMenuBuilder: mobileTwakeContextMenuBuilder,
-                    controller: controller.usernameController,
-                    textInputAction: TextInputAction.next,
-                    keyboardType: TextInputType.emailAddress,
-                    autofillHints:
-                        controller.loading ? null : [AutofillHints.username],
-                    decoration: InputDecoration(
-                      prefixIcon: const Icon(Icons.account_box_outlined),
-                      errorText: controller.usernameError,
-                      errorStyle: const TextStyle(color: Colors.orange),
-                      hintText: L10n.of(context)!.emailOrUsername,
-                    ),
-                  ),
-                ),
-                Padding(
-                  padding: const EdgeInsets.all(12.0),
-                  child: TextField(
-                    readOnly: controller.loading,
-                    autocorrect: false,
-                    autofillHints:
-                        controller.loading ? null : [AutofillHints.password],
-                    contextMenuBuilder: mobileTwakeContextMenuBuilder,
-                    controller: controller.passwordController,
-                    textInputAction: TextInputAction.go,
-                    obscureText: !controller.showPassword,
-                    onSubmitted: (_) => controller.login(),
-                    decoration: InputDecoration(
-                      prefixIcon: const Icon(Icons.lock_outlined),
-                      errorText: controller.passwordError,
-                      errorStyle: const TextStyle(color: Colors.orange),
-                      suffixIcon: IconButton(
-                        onPressed: controller.toggleShowPassword,
-                        icon: Icon(
-                          controller.showPassword
-                              ? Icons.visibility_off_outlined
-                              : Icons.visibility_outlined,
-                          color: Colors.black,
-                        ),
-                      ),
-                      hintText: L10n.of(context)!.password,
-                    ),
-                  ),
-                ),
-                Hero(
-                  tag: 'signinButton',
-                  child: Padding(
-                    padding: const EdgeInsets.all(12.0),
-                    child: ElevatedButton.icon(
-                      style: ElevatedButton.styleFrom(
-                        backgroundColor: Theme.of(context).colorScheme.primary,
-                        foregroundColor:
-                            Theme.of(context).colorScheme.onPrimary,
-                      ),
-                      onPressed: controller.loading ? null : controller.login,
-                      icon: const Icon(Icons.login_outlined),
-                      label: controller.loading
-                          ? const LinearProgressIndicator()
-                          : Text(L10n.of(context)!.login),
-                    ),
-                  ),
-                ),
-                Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 16.0),
-                  child: Row(
-                    children: [
-                      Expanded(
-                        child: Divider(
-                          thickness: 1,
-                          color: Theme.of(context).dividerColor,
-                        ),
-                      ),
-                      Padding(
-                        padding: const EdgeInsets.all(12.0),
-                        child: Text(
-                          L10n.of(context)!.or,
-                          style: const TextStyle(fontSize: 18),
-                        ),
-                      ),
-                      Expanded(
-                        child: Divider(
-                          thickness: 1,
-                          color: Theme.of(context).dividerColor,
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-                Padding(
-                  padding: const EdgeInsets.all(12.0),
-                  child: ElevatedButton.icon(
-                    onPressed: controller.loading
-                        ? () {}
-                        : controller.passwordForgotten,
-                    style: ElevatedButton.styleFrom(
-                      foregroundColor: Theme.of(context).colorScheme.error,
-                      backgroundColor: Theme.of(context).colorScheme.onError,
-                    ),
-                    icon: const Icon(Icons.safety_check_outlined),
-                    label: Text(L10n.of(context)!.passwordForgotten),
-                  ),
-                ),
-              ],
+      body: AutofillGroup(
+        child: ListView(
+          padding: const EdgeInsets.symmetric(horizontal: 24.0),
+          children: <Widget>[
+            const SizedBox(height: 40),
+            
+            // Logo ou Icône de bienvenue
+            Icon(Icons.lock_person_rounded, size: 80, color: AppConfig.primaryColor),
+            const SizedBox(height: 24),
+            
+            Text(
+              "Accédez à votre espace sécurisé",
+              textAlign: TextAlign.center,
+              style: theme.textTheme.headlineSmall?.copyWith(fontWeight: FontWeight.bold),
             ),
-          );
-        },
+            const SizedBox(height: 32),
+
+            // Champ Identifiant
+            TextField(
+              controller: controller.usernameController,
+              readOnly: controller.loading,
+              autofocus: true,
+              decoration: InputDecoration(
+                prefixIcon: const Icon(Icons.person_outline),
+                labelText: L10n.of(context)!.emailOrUsername,
+                errorText: controller.usernameError,
+                border: const OutlineInputBorder(),
+              ),
+              textInputAction: TextInputAction.next,
+            ),
+            const SizedBox(height: 20),
+
+            // Champ Mot de passe
+            TextField(
+              controller: controller.passwordController,
+              readOnly: controller.loading,
+              obscureText: !controller.showPassword,
+              decoration: InputDecoration(
+                prefixIcon: const Icon(Icons.lock_outline),
+                labelText: L10n.of(context)!.password,
+                errorText: controller.passwordError,
+                border: const OutlineInputBorder(),
+                suffixIcon: IconButton(
+                  onPressed: controller.toggleShowPassword,
+                  icon: Icon(
+                    controller.showPassword ? Icons.visibility_off : Icons.visibility,
+                  ),
+                ),
+              ),
+              onSubmitted: (_) => controller.login(),
+            ),
+            const SizedBox(height: 32),
+
+            // Bouton de connexion
+            SizedBox(
+              height: 56,
+              child: ElevatedButton(
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: AppConfig.primaryColor,
+                  foregroundColor: Colors.white,
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
+                ),
+                onPressed: controller.loading ? null : controller.login,
+                child: controller.loading
+                    ? const CircularProgressIndicator(color: Colors.white)
+                    : Text(
+                        L10n.of(context)!.login.toUpperCase(),
+                        style: const TextStyle(fontSize: 16, fontWeight: FontWeight.bold),
+                      ),
+              ),
+            ),
+            
+            const SizedBox(height: 40),
+
+            // Section Information Admin (Puisque pas d'auto-inscription)
+            Container(
+              padding: const EdgeInsets.all(16),
+              decoration: BoxDecoration(
+                color: theme.colorScheme.surfaceVariant.withOpacity(0.5),
+                borderRadius: BorderRadius.circular(12),
+                border: Border.all(color: theme.dividerColor),
+              ),
+              child: Column(
+                children: [
+                  Text(
+                    "Vous n'avez pas encore de compte ?",
+                    style: theme.textTheme.bodyMedium?.copyWith(fontWeight: FontWeight.bold),
+                  ),
+                  const SizedBox(height: 8),
+                  Text(
+                    "L'inscription est réservée aux membres autorisés. Veuillez contacter votre administrateur système pour obtenir vos accès.",
+                    textAlign: TextAlign.center,
+                    style: theme.textTheme.bodySmall,
+                  ),
+                ],
+              ),
+            ),
+            
+            const SizedBox(height: 20),
+
+            // Mot de passe oublié (optionnel)
+            TextButton(
+              onPressed: controller.loading ? null : controller.passwordForgotten,
+              child: Text(
+                L10n.of(context)!.passwordForgotten,
+                style: TextStyle(color: theme.colorScheme.secondary),
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }

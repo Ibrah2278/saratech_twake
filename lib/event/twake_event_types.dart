@@ -1,6 +1,6 @@
 class TwakeEventTypes {
-  static const String shareFileEventType = 'app.twake.shared.file';
+  static const String shareFileEventType = '174.138.180.10://shared.file';
   static const String addressBookUpdatedEventType =
-      'app.twake.addressbook.updated';
+      '174.138.180.10://addressbook.updated';
   static const String supportChatCreatedEventType = 'app.twake.support_room';
 }

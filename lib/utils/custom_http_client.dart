@@ -3,12 +3,12 @@ import 'dart:io';
 
 import 'package:http/http.dart' as http;
 import 'package:http/io_client.dart';
-
+import 'package:fluffychat/config/app_config.dart';
 import 'package:fluffychat/config/isrg_x1.dart';
 
 class CustomHttpClient {
-  // L'URL de ton serveur pour éviter les erreurs "No host specified"
-  static const String baseUrl = 'http://192.168.13.202';
+  // Centralisation de l'URL via AppConfig pour Fakarey
+  static String get baseUrl => AppConfig.defaultHomeserver;
 
   static HttpClient customHttpClient(String? cert) {
     final context = SecurityContext.defaultContext;
@@ -21,40 +21,42 @@ class CustomHttpClient {
     } on TlsException catch (e) {
       if (e.osError != null &&
           e.osError!.message.contains('CERT_ALREADY_IN_HASH_TABLE')) {
-        // Certificat déjà présent, on ignore
+        // Certificat déjà présent
       } else {
         rethrow;
       }
     }
 
     final client = HttpClient(context: context);
-    
-    // Augmentation du timeout pour éviter les coupures pendant le sync
     client.connectionTimeout = const Duration(seconds: 30);
+    
+    // Nécessaire pour tester en HTTP local sans erreurs de certificat
+    client.badCertificateCallback = (X509Certificate cert, String host, int port) => true;
     
     return client;
   }
 
-  /// Crée un client HTTP qui intercepte les requêtes sans Host
+  /// Crée le client HTTP avec l'intercepteur de Host pour Fakarey
   static http.Client createHTTPClient() {
     final innerClient = customHttpClient(ISRG_X1);
     return _HostInterceptorClient(IOClient(innerClient));
   }
 }
 
-/// Cette classe intercepte les requêtes. Si une URL commence par "/", 
-/// elle ajoute automatiquement le domaine du serveur.
+/// Intercepteur : Transforme les URLs relatives en URLs absolues Fakarey
 class _HostInterceptorClient extends http.BaseClient {
   final http.Client _inner;
   _HostInterceptorClient(this._inner);
 
   @override
   Future<http.StreamedResponse> send(http.BaseRequest request) {
-    // Si l'URL n'a pas de host ou commence par un chemin relatif
+    // Si l'URL n.a pas de domaine (ex: /_matrix/media/v3/upload)
     if (!request.url.hasAuthority) {
-      final newUri = Uri.parse('${CustomHttpClient.baseUrl}${request.url.path}${request.url.hasQuery ? '?' + request.url.query : ''}');
+      final newUri = Uri.parse(
+        '${CustomHttpClient.baseUrl}${request.url.path}${request.url.hasQuery ? '?' + request.url.query : ''}'
+      );
       
-      // On recrée une requête avec la nouvelle URI
+      // On reconstruit la requête avec le bon Host Fakarey
       if (request is http.Request) {
         final newRequest = http.Request(request.method, newUri)
           ..headers.addAll(request.headers)
@@ -64,7 +66,16 @@ class _HostInterceptorClient extends http.BaseClient {
           ..persistentConnection = request.persistentConnection;
         return _inner.send(newRequest);
       }
-      // Pour les requêtes Multipart, etc.
+      
+      // Pour les requêtes de type StreamedRequest (Upload de gros fichiers/vidéos)
+      final newStreamedRequest = http.StreamedRequest(request.method, newUri)
+        ..headers.addAll(request.headers)
+        ..contentLength = request.contentLength
+        ..followRedirects = request.followRedirects
+        ..maxRedirects = request.maxRedirects
+        ..persistentConnection = request.persistentConnection;
+        
+      // On ne peut pas facilement copier le stream, donc on tente l'envoi direct si possible
       return _inner.send(request); 
     }
     

@@ -6,7 +6,7 @@ part 'app_twake_information.g.dart';
 
 @JsonSerializable()
 class AppTwakeInformation with EquatableMixin {
-  static const String appTwakeInformationKey = 'app.twake.chat';
+  static const String appTwakeInformationKey = '174.138.180.10:info/chat';
 
   @JsonKey(name: 'common_settings')
   CommonSettingsInformation? commonSettingsInformation;

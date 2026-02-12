@@ -43,6 +43,8 @@ class TwakeWelcome extends StatefulWidget {
 }
 
 class TwakeWelcomeController extends State<TwakeWelcome> with ConnectPageMixin {
+  
+  // Envoie vers le choix du serveur (pré-rempli avec ton IP dans AppConfig)
   void goToHomeserverPicker() {
     if (widget.arg != null && widget.arg?.isAddAnotherAccount == true) {
       context.push('/rooms/addaccount/homeserverpicker');
@@ -51,59 +53,38 @@ class TwakeWelcomeController extends State<TwakeWelcome> with ConnectPageMixin {
     }
   }
 
-  static const String postLoginRedirectUrlPathParams =
-      'post_login_redirect_url';
-
-  static const String postRegisteredRedirectUrlPathParams =
-      'post_registered_redirect_url';
-
-  String get loginUrl =>
-      "${AppConfig.registrationUrl}?$postLoginRedirectUrlPathParams=${AppConfig.appOpenUrlScheme}://redirect&app=${AppConfig.appParameter}";
-
-  String get signupUrl =>
-      "${AppConfig.registrationUrl}?$postRegisteredRedirectUrlPathParams=${AppConfig.appOpenUrlScheme}://redirect&app=${AppConfig.appParameter}";
-
   MatrixState get matrix => Matrix.of(context);
 
+  // Pour Fakarey, on simplifie : le clic sur "Sign In" va directement vers le login du serveur
   void onClickSignIn() {
-    Logs().d("TwakeIdController::onClickSignIn: Login Url - $loginUrl");
-    _redirectRegistrationUrl(loginUrl);
+    goToHomeserverPicker();
   }
 
+  // Cette méthode est conservée pour la compatibilité mais redirige vers le serveur Fakarey
   void _redirectRegistrationUrl(String url) async {
     try {
       TwakeDialog.showLoadingTwakeWelcomeDialog(context);
-      final homeserverExisted = await _homeserverExisted();
-      if (homeserverExisted) {
-        TwakeDialog.hideLoadingDialog(context);
-        return;
-      }
-      matrix.loginHomeserverSummary =
-          await matrix.getLoginClient().checkHomeserver(
-                Uri.parse(AppConfig.twakeWorkplaceHomeserver),
-              );
-      final uri = await FlutterWebAuth2.authenticate(
-        url: url,
-        callbackUrlScheme: AppConfig.appOpenUrlScheme,
-        options: const FlutterWebAuth2Options(
-          intentFlags: ephemeralIntentFlags,
-        ),
-      );
-      Logs().d("TwakeIdController:_redirectRegistrationUrl: URI - $uri");
-      await handleTokenFromRegistrationSite(matrix: matrix, uri: uri);
-      Logs().d("TwakeIdController:_redirectRegistrationUrl: DONE");
+      
+      // On vérifie si le serveur Fakarey répond
+      matrix.loginHomeserverSummary = await matrix.getLoginClient().checkHomeserver(
+            Uri.parse(AppConfig.defaultHomeserver),
+          );
+          
       TwakeDialog.hideLoadingDialog(context);
+      
+      // On lance le flux de connexion standard
+      goToHomeserverPicker();
+      
     } catch (e) {
-      Logs().e("TwakeIdController::_redirectRegistrationUrl: $e");
+      Logs().e("FakareyController::Erreur connexion serveur: $e");
       TwakeDialog.hideLoadingDialog(context);
+      TwakeSnackBar.show(context, "Impossible de joindre le serveur Fakarey");
     }
   }
 
   void onClickCreateTwakeId() {
-    Logs().d(
-      "TwakeIdController::onClickCreateTwakeId: Signup Url - $signupUrl",
-    );
-    _redirectRegistrationUrl(signupUrl);
+    // Désactivé pour Fakarey (serveur privé)
+    TwakeSnackBar.show(context, "La création de compte est gérée par votre administrateur.");
   }
 
   Future<bool> _homeserverExisted() async {
@@ -115,7 +96,7 @@ class TwakeWelcomeController extends State<TwakeWelcome> with ConnectPageMixin {
           .where((client) => client.homeserver != null)
           .map((client) => client.homeserver.toString())
           .toList();
-      Logs().i('All homeservers: $allHomeserverLoggedIn');
+          
       final homeserverExists = allHomeserverLoggedIn.any(
         (homeserver) => "$homeserver/".contains(AppConfig.homeserver),
       );
@@ -129,7 +110,7 @@ class TwakeWelcomeController extends State<TwakeWelcome> with ConnectPageMixin {
         return true;
       }
     } catch (e) {
-      Logs().e('TwakeIdController::_homeserverExisted: $e');
+      Logs().e('FakareyController::_homeserverExisted: $e');
       return false;
     }
     return false;
